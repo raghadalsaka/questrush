@@ -72,15 +72,15 @@
     },
     {
       "id": "g6-fin-04-06",
-      "prompt": "The school trip is free, so you ____ bring any money.",
+      "prompt": "What does \"You don't have to wear a costume\" mean?",
       "options": [
-        "must",
-        "have",
-        "don't have to",
-        "mustn't"
+        "Wearing a costume is forbidden.",
+        "Only teachers may wear costumes.",
+        "Wearing a costume is optional.",
+        "Everyone must wear a costume."
       ],
       "correctIndex": 2,
-      "explanation": "Money isn't necessary, so use don't have to."
+      "explanation": "Don't have to removes necessity; it does not forbid the action."
     },
     {
       "id": "g6-fin-04-07",
@@ -180,12 +180,12 @@
     },
     {
       "id": "g6-fin-04-15",
-      "prompt": "Join the sentences:\nPetra is a famous city. It was carved into red rock.",
+      "prompt": "Join the sentences:\nPetra is a famous city. It attracts visitors from all over the world.",
       "options": [
-        "Petra, which was carved into red rock, is a famous city.",
-        "Petra, that was carved into red rock, is a famous city.",
-        "Petra, who was carved into red rock, is a famous city.",
-        "Petra which was carved into red rock is a famous city."
+        "Petra, which attracts visitors from all over the world, is a famous city.",
+        "Petra, that attracts visitors from all over the world, is a famous city.",
+        "Petra, who attracts visitors from all over the world, is a famous city.",
+        "Petra which attracts visitors from all over the world is a famous city."
       ],
       "correctIndex": 0,
       "explanation": "A place needs which, with commas around the extra information."
@@ -228,15 +228,15 @@
     },
     {
       "id": "g6-fin-04-19",
-      "prompt": "Sara, ____ brother plays for the national team, is in my class.",
+      "prompt": "Which pronoun cannot introduce a non-defining relative clause?",
       "options": [
-        "that",
-        "who",
+        "whose",
         "which",
-        "whose"
+        "who",
+        "that"
       ],
       "correctIndex": 3,
-      "explanation": "Whose shows that the brother belongs to Sara."
+      "explanation": "That is used in defining clauses, not non-defining clauses with commas."
     },
     {
       "id": "g6-fin-04-20",
@@ -245,7 +245,7 @@
         "English is spoken all over the world.",
         "English is speak all over the world.",
         "English spoken all over the world.",
-        "English was spoken all over the world."
+        "English are spoken all over the world."
       ],
       "correctIndex": 0,
       "explanation": "Present simple passive: is + past participle (spoken)."
@@ -281,7 +281,7 @@
         "The beach is cleaned every Saturday.",
         "The beach cleaned every Saturday.",
         "The beach is clean every Saturday.",
-        "The beach was cleaned every Saturday."
+        "The beach are cleaned every Saturday."
       ],
       "correctIndex": 0,
       "explanation": "Present simple passive: is + past participle (cleaned)."
@@ -300,15 +300,15 @@
     },
     {
       "id": "g6-fin-04-25",
-      "prompt": "Rewrite in the passive:\nThe town organises a festival every spring.",
+      "prompt": "Choose the sentence in the passive voice.",
       "options": [
-        "A festival organised every spring.",
-        "A festival are organised every spring.",
-        "A festival is organised every spring.",
-        "A festival is organise every spring."
+        "The pupils like decorating lanterns.",
+        "Pupils decorate the lanterns.",
+        "The lanterns are decorated by pupils.",
+        "Pupils are decorating the lanterns."
       ],
       "correctIndex": 2,
-      "explanation": "Singular subject: is + past participle (organised)."
+      "explanation": "The lanterns receive the action; are decorated is passive."
     },
     {
       "id": "g6-fin-04-26",
@@ -324,15 +324,15 @@
     },
     {
       "id": "g6-fin-04-27",
-      "prompt": "Original: Put away your books.\nWhich sentence uses a pronoun correctly?",
+      "prompt": "Keep the tense and use a pronoun: She takes off her coat.",
       "options": [
-        "Put them on.",
-        "Put away them.",
-        "Put them away.",
-        "Put it away."
+        "She takes them off.",
+        "She takes off it.",
+        "She takes it off.",
+        "She took it off."
       ],
       "correctIndex": 2,
-      "explanation": "Books is plural, so use them, and it goes before away."
+      "explanation": "A pronoun goes between takes and off; coat is singular and the tense stays present."
     },
     {
       "id": "g6-fin-04-28",
@@ -348,15 +348,15 @@
     },
     {
       "id": "g6-fin-04-29",
-      "prompt": "Original: I put on my gloves.\nWhich sentence uses a pronoun correctly?",
+      "prompt": "Keep the tense and use a pronoun: We tried on the boots.",
       "options": [
-        "I put them off.",
-        "I put them on.",
-        "I put it on.",
-        "I put on them."
+        "We tried it on.",
+        "We tried them on.",
+        "We try them on.",
+        "We tried on them."
       ],
       "correctIndex": 1,
-      "explanation": "Gloves is plural, so use them, and it goes before on."
+      "explanation": "Boots is plural, so use them between tried and on."
     },
     {
       "id": "g6-fin-04-30",

@@ -60,7 +60,7 @@
     },
     {
       "id": "g6-fin-01-05",
-      "prompt": "In Ancient Egypt, the ____ ruled the whole country and was treated like a god.",
+      "prompt": "In Ancient Egypt, the ____ ruled the whole country, and people treated him like a god.",
       "options": [
         "nephew",
         "teenager",
@@ -72,7 +72,7 @@
     },
     {
       "id": "g6-fin-01-06",
-      "prompt": "In Ancient Rome, only people with a high ____ in society were allowed to wear purple clothes.",
+      "prompt": "In Ancient Rome, only people with a high ____ in society could wear purple clothes.",
       "options": [
         "lantern",
         "gesture",
@@ -264,7 +264,7 @@
     },
     {
       "id": "g6-fin-01-22",
-      "prompt": "The ____ pyramids were built more than four thousand years ago.",
+      "prompt": "The ____ pyramids of Egypt are more than four thousand years old.",
       "options": [
         "ancient",
         "lunar",
@@ -276,7 +276,7 @@
     },
     {
       "id": "g6-fin-01-23",
-      "prompt": "The same bread recipe has been passed down through every ____ of our family: from my great-grandmother to my mother.",
+      "prompt": "Every ____ of our family uses the same bread recipe: my great-grandmother, my grandmother and my mother.",
       "options": [
         "generation",
         "occasion",

@@ -1,6 +1,8 @@
 import { mount } from '@vue/test-utils'
 import { describe, expect, it } from 'vitest'
+import { defineComponent, h } from 'vue'
 import AdventureMap from '../../src/components/AdventureMap.vue'
+import ConfirmDialog from '../../src/components/ConfirmDialog.vue'
 import PawnBadge from '../../src/components/PawnBadge.vue'
 import QuestionCard from '../../src/components/QuestionCard.vue'
 import StudentProgressPanel from '../../src/components/StudentProgressPanel.vue'
@@ -136,5 +138,19 @@ describe('StudentProgressPanel', () => {
     ])
     await wrapper.find('button').trigger('click')
     expect(wrapper.emitted('showEveryone')).toHaveLength(1)
+  })
+})
+
+describe('ConfirmDialog', () => {
+  it('gives each dialog on a page its own title and message ids', () => {
+    const props = { open: false, message: 'Message', confirmLabel: 'OK' }
+    const Page = defineComponent(() => () => [h(ConfirmDialog, { ...props, title: 'First' }), h(ConfirmDialog, { ...props, title: 'Second' })])
+    const dialogs = mount(Page).findAll('dialog')
+    const titles = dialogs.map((dialog) => dialog.attributes('aria-labelledby'))
+    expect(new Set(titles).size).toBe(2)
+    dialogs.forEach((dialog, index) => {
+      expect(dialog.find(`[id="${titles[index]}"]`).text()).toBe(index === 0 ? 'First' : 'Second')
+      expect(dialog.find(`[id="${dialog.attributes('aria-describedby')}"]`).text()).toBe('Message')
+    })
   })
 })

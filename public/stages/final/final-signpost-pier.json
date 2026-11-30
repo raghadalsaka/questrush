@@ -108,15 +108,15 @@
     },
     {
       "id": "g6-fin-05-09",
-      "prompt": "ZOO NOTICE\nPlease do not feed the animals. They follow a special diet prepared by our staff.\n\nWhat does the notice say?",
+      "prompt": "SCHOOL TRIP: The coach now leaves at 8:30, thirty minutes earlier than planned. Be at school by 8:15.\n\nWhat does the notice mean?",
       "options": [
-        "Visitors mustn't give the animals food.",
-        "Visitors can buy food for the animals.",
-        "Staff prepare food for visitors.",
-        "Visitors can feed the animals with staff help."
+        "Pupils must arrive before the new departure time.",
+        "The school has cancelled the trip.",
+        "The coach will leave later than planned.",
+        "Pupils should arrive at 9:00."
       ],
       "correctIndex": 0,
-      "explanation": "Do not feed the animals means visitors mustn't give them food."
+      "explanation": "The coach leaves earlier, and pupils must be there by 8:15."
     },
     {
       "id": "g6-fin-05-10",
@@ -132,15 +132,15 @@
     },
     {
       "id": "g6-fin-05-11",
-      "prompt": "CLASS 6B\nPlease bring a clean, empty plastic bottle on Wednesday. We will use it to build a bird feeder.\n\nWhy do students need a bottle?",
+      "prompt": "Hi Rami, tell me tonight if you want a ticket. I will buy ours tomorrow and you can pay me back at school. — Hani\n\nWhat does Hani need Rami to do first?",
       "options": [
-        "To sell it at the school fair.",
-        "To send it to a recycling factory.",
-        "To make something for birds.",
-        "To drink water during the lesson."
+        "Repay Hani before tonight.",
+        "Meet him at the ticket office now.",
+        "Confirm whether he wants a ticket.",
+        "Buy Hani a ticket immediately."
       ],
       "correctIndex": 2,
-      "explanation": "The bottle will become a bird feeder."
+      "explanation": "Hani needs a reply before he buys the tickets tomorrow."
     },
     {
       "id": "g6-fin-05-12",
@@ -180,15 +180,15 @@
     },
     {
       "id": "g6-fin-05-15",
-      "prompt": "PARENTS' EVENING\nParents can meet teachers from 4 to 7 p.m. Please book a time online so you don't have to wait.\n\nWhy should parents book online?",
+      "prompt": "FESTIVAL VOLUNTEERS: You do not need to bring lunch. Food will be provided, but bring your own refillable bottle.\n\nWhat should volunteers bring?",
       "options": [
-        "To change the time of the event.",
-        "To meet every teacher.",
-        "To pay for the event.",
-        "So they don't have to wait."
+        "Disposable plates.",
+        "Lunch for everyone.",
+        "Nothing at all.",
+        "A refillable bottle."
       ],
       "correctIndex": 3,
-      "explanation": "Booking a time means parents won't need to wait."
+      "explanation": "Food is supplied, but volunteers are asked to bring their bottles."
     },
     {
       "id": "g6-fin-05-16",

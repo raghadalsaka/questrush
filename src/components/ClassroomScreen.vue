@@ -52,6 +52,16 @@ watch(
   },
 )
 
+// While a session is open, the exam picker stays reachable but a past term's map does not.
+watch(
+  () => viewTerm.value?.slug ?? null,
+  (term) => {
+    if (session.value !== null && term !== null && term !== currentTerm.slug) {
+      navigateTo({ name: 'classroom', slug: props.classroomSlug, term: currentTerm.slug })
+    }
+  },
+)
+
 onMounted(teacher.load)
 
 async function showList(): Promise<void> {
@@ -87,9 +97,10 @@ function setAbsent(studentId: string, absent: boolean): void {
   <main v-else class="grid gap-4 px-3 py-4 lg:grid-cols-[minmax(0,1fr)_30rem] lg:px-6">
     <header class="flex flex-wrap items-center gap-x-6 gap-y-2 lg:col-span-2">
       <a :href="routeHash({ name: 'classrooms' })" class="link-back">All classrooms</a>
-      <h1 class="flex-1 font-display text-4xl leading-tight font-extrabold">
-        {{ classroom.name }} <span class="text-ink-soft">· {{ viewTerm.title }}</span>
-      </h1>
+      <div class="flex-1">
+        <h1 class="font-display text-4xl leading-tight font-extrabold">{{ classroom.name }}</h1>
+        <p class="font-display text-xl font-extrabold text-ink-soft">{{ viewTerm.title }}</p>
+      </div>
       <a :href="routeHash({ name: 'classroom', slug: classroom.slug })" class="btn btn-small">Change Exam</a>
       <div class="flex flex-wrap items-center gap-2">
         <span class="text-base text-ink-soft">Student link:</span>

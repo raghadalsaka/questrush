@@ -26,10 +26,10 @@
       "id": "g6-mid-04-02",
       "prompt": "THE UNLABELLED ALBUM\nNadia found an album while helping her aunt tidy a cupboard. Several photographs had no names or dates. At first, she wanted to label them by guessing. Her aunt suggested asking relatives instead. One uncle recognised a village square, but he was unsure about the year. Nadia wrote his suggestion in pencil and added a question mark. After two more interviews, she corrected one date. At the school display, she explained how her information had changed. Her teacher praised her careful checking, not the number of photographs. Nadia decided to keep a separate list of facts that still needed evidence.\n\nWhy did Nadia add a question mark?",
       "options": [
-        "The photograph was damaged.",
+        "The photograph had a tear.",
         "The village had no name.",
         "Her uncle disliked the album.",
-        "The year had not been confirmed."
+        "Nobody had confirmed the year."
       ],
       "correctIndex": 3,
       "explanation": "Her uncle was unsure about the year, so the question mark showed uncertainty."
@@ -84,7 +84,7 @@
     },
     {
       "id": "g6-mid-04-07",
-      "prompt": "A THOUGHTFUL PRESENT\nBefore a class visit to a community centre, pupils planned to buy a large glass ornament for the organiser. Karim noticed that the centre had little shelf space and that young children often used the room. He suggested asking what would be useful. The organiser mentioned that the reading corner needed new books. The pupils chose several books and wrote friendly messages on separate cards. Karim worried that books would seem less exciting than an ornament. During the visit, however, he saw children reading them straight away. He realised that a useful gift could show care better than an expensive decoration.\n\nHow did the pupils find out what was needed?",
+      "prompt": "A THOUGHTFUL PRESENT\nBefore a class visit to a community centre, pupils planned to buy a large glass ornament for the organiser. Karim noticed that the centre had little shelf space and that young children often used the room. He suggested asking what would be useful. The organiser mentioned that the reading corner needed new books. The pupils chose several books and wrote friendly messages on separate cards. Karim worried that books would seem less exciting than an ornament. During the visit, however, he saw children reading them straight away. He realised that a useful gift could show care better than an expensive decoration.\n\nHow did the pupils find out what the centre needed?",
       "options": [
         "They read the pupils' exam papers.",
         "They asked the organiser.",
@@ -149,7 +149,7 @@
         "It contained no words.",
         "It described a different school.",
         "Some visitors lost interest.",
-        "It was written in another language."
+        "Someone wrote it in another language."
       ],
       "correctIndex": 2,
       "explanation": "Some visitors stopped listening while she read the entire script."
@@ -192,7 +192,7 @@
     },
     {
       "id": "g6-mid-04-16",
-      "prompt": "THE CHANGING ROUTE\nFor a local-history project, Rami drew a walking route past four old buildings. He checked the distances on a map but did not visit the streets first. During a practice walk, his group found that the bridge near the last building was closed. Rami wanted to remove the building from the project. His friend suggested a different path through the park. It took ten extra minutes, but it passed a useful information board about the town. They added that stop and changed the start time so the walk would still finish before lunch. Rami learned that planning on paper was only the beginning.\n\nWhat had Rami failed to do before the practice walk?",
+      "prompt": "THE CHANGING ROUTE\nFor a local-history project, Rami drew a walking route past four old buildings. He checked the distances on a map but did not visit the streets first. During a practice walk, his group found that nobody could cross the bridge near the last building. Rami wanted to remove the building from the project. His friend suggested a different path through the park. It took ten extra minutes, but it passed a useful information board about the town. They added that stop and changed the start time so the walk would still finish before lunch. Rami learned that planning on paper was only the beginning.\n\nWhat had Rami failed to do before the practice walk?",
       "options": [
         "Measure the distances on a map.",
         "Draw a map.",
@@ -204,19 +204,19 @@
     },
     {
       "id": "g6-mid-04-17",
-      "prompt": "THE CHANGING ROUTE\nFor a local-history project, Rami drew a walking route past four old buildings. He checked the distances on a map but did not visit the streets first. During a practice walk, his group found that the bridge near the last building was closed. Rami wanted to remove the building from the project. His friend suggested a different path through the park. It took ten extra minutes, but it passed a useful information board about the town. They added that stop and changed the start time so the walk would still finish before lunch. Rami learned that planning on paper was only the beginning.\n\nWhat problem did the group discover?",
+      "prompt": "THE CHANGING ROUTE\nFor a local-history project, Rami drew a walking route past four old buildings. He checked the distances on a map but did not visit the streets first. During a practice walk, his group found that nobody could cross the bridge near the last building. Rami wanted to remove the building from the project. His friend suggested a different path through the park. It took ten extra minutes, but it passed a useful information board about the town. They added that stop and changed the start time so the walk would still finish before lunch. Rami learned that planning on paper was only the beginning.\n\nWhat problem did the group discover?",
       "options": [
         "All four buildings were new.",
         "The park had disappeared.",
-        "A bridge was closed.",
+        "They couldn't cross a bridge.",
         "There was no map of the town."
       ],
       "correctIndex": 2,
-      "explanation": "The bridge near the last building was closed."
+      "explanation": "Nobody could cross the bridge near the last building."
     },
     {
       "id": "g6-mid-04-18",
-      "prompt": "THE CHANGING ROUTE\nFor a local-history project, Rami drew a walking route past four old buildings. He checked the distances on a map but did not visit the streets first. During a practice walk, his group found that the bridge near the last building was closed. Rami wanted to remove the building from the project. His friend suggested a different path through the park. It took ten extra minutes, but it passed a useful information board about the town. They added that stop and changed the start time so the walk would still finish before lunch. Rami learned that planning on paper was only the beginning.\n\nWhat was an advantage of the alternative path?",
+      "prompt": "THE CHANGING ROUTE\nFor a local-history project, Rami drew a walking route past four old buildings. He checked the distances on a map but did not visit the streets first. During a practice walk, his group found that nobody could cross the bridge near the last building. Rami wanted to remove the building from the project. His friend suggested a different path through the park. It took ten extra minutes, but it passed a useful information board about the town. They added that stop and changed the start time so the walk would still finish before lunch. Rami learned that planning on paper was only the beginning.\n\nWhat was an advantage of the alternative path?",
       "options": [
         "It passed a useful information board.",
         "It avoided every old building.",
@@ -228,7 +228,7 @@
     },
     {
       "id": "g6-mid-04-19",
-      "prompt": "THE CHANGING ROUTE\nFor a local-history project, Rami drew a walking route past four old buildings. He checked the distances on a map but did not visit the streets first. During a practice walk, his group found that the bridge near the last building was closed. Rami wanted to remove the building from the project. His friend suggested a different path through the park. It took ten extra minutes, but it passed a useful information board about the town. They added that stop and changed the start time so the walk would still finish before lunch. Rami learned that planning on paper was only the beginning.\n\nWhy did they change the start time?",
+      "prompt": "THE CHANGING ROUTE\nFor a local-history project, Rami drew a walking route past four old buildings. He checked the distances on a map but did not visit the streets first. During a practice walk, his group found that nobody could cross the bridge near the last building. Rami wanted to remove the building from the project. His friend suggested a different path through the park. It took ten extra minutes, but it passed a useful information board about the town. They added that stop and changed the start time so the walk would still finish before lunch. Rami learned that planning on paper was only the beginning.\n\nWhy did they change the start time?",
       "options": [
         "To finish before lunch despite the longer route.",
         "To walk after lunch.",
@@ -240,7 +240,7 @@
     },
     {
       "id": "g6-mid-04-20",
-      "prompt": "THE CHANGING ROUTE\nFor a local-history project, Rami drew a walking route past four old buildings. He checked the distances on a map but did not visit the streets first. During a practice walk, his group found that the bridge near the last building was closed. Rami wanted to remove the building from the project. His friend suggested a different path through the park. It took ten extra minutes, but it passed a useful information board about the town. They added that stop and changed the start time so the walk would still finish before lunch. Rami learned that planning on paper was only the beginning.\n\nWhat did Rami learn?",
+      "prompt": "THE CHANGING ROUTE\nFor a local-history project, Rami drew a walking route past four old buildings. He checked the distances on a map but did not visit the streets first. During a practice walk, his group found that nobody could cross the bridge near the last building. Rami wanted to remove the building from the project. His friend suggested a different path through the park. It took ten extra minutes, but it passed a useful information board about the town. They added that stop and changed the start time so the walk would still finish before lunch. Rami learned that planning on paper was only the beginning.\n\nWhat did Rami learn?",
       "options": [
         "Maps are never useful.",
         "Every problem requires cancelling a project.",
@@ -336,7 +336,7 @@
     },
     {
       "id": "g6-mid-04-28",
-      "prompt": "A SMALL EXHIBITION\nThe history club wanted to fill a hall with displays for the school anniversary. With only a week left, the pupils had collected many objects but had little reliable information about them. Their teacher asked visitors what they would want to learn. The answers showed that clear stories mattered more than the number of objects. The club chose five items with well-supported histories. They used large labels and added an audio recording for visitors who preferred listening. Some pupils worried that the hall would look empty. On the day, visitors spent time discussing the five objects rather than rushing past crowded tables. The club decided that a smaller display could still be successful.\n\nWhy was an audio recording added?",
+      "prompt": "A SMALL EXHIBITION\nThe history club wanted to fill a hall with displays for the school anniversary. With only a week left, the pupils had collected many objects but had little reliable information about them. Their teacher asked visitors what they would want to learn. The answers showed that clear stories mattered more than the number of objects. The club chose five items with well-supported histories. They used large labels and added an audio recording for visitors who preferred listening. Some pupils worried that the hall would look empty. On the day, visitors spent time discussing the five objects rather than rushing past crowded tables. The club decided that a smaller display could still be successful.\n\nWhy did the club add an audio recording?",
       "options": [
         "To offer information to people who preferred listening.",
         "To announce a cancelled event.",

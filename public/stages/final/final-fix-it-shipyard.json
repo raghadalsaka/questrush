@@ -120,12 +120,12 @@
     },
     {
       "id": "g6-fin-03-10",
-      "prompt": "Find the mistake:\n\"The old castle, who was built in 1500, is now a museum.\"\nWhich correction is right?",
+      "prompt": "Find the mistake:\n\"The old castle, who stands on the hill, is now a museum.\"\nWhich correction is right?",
       "options": [
         "\"who\" should be \"whose\"",
-        "\"is\" should be \"was\"",
+        "\"is\" should be \"are\"",
         "\"who\" should be \"which\"",
-        "\"was\" should be \"were\""
+        "\"stands\" should be \"stand\""
       ],
       "correctIndex": 2,
       "explanation": "Use which for things in a non-defining clause."
@@ -180,15 +180,15 @@
     },
     {
       "id": "g6-fin-03-15",
-      "prompt": "Find the mistake:\n\"The museum was visit by thousands of tourists last year.\"\nWhich correction is right?",
+      "prompt": "Find the mistake:\n\"The museum is visit by thousands of tourists every year.\"\nWhich correction is right?",
       "options": [
-        "\"was\" should be \"is\"",
+        "\"is\" should be \"are\"",
         "\"visit\" should be \"visited\"",
         "\"by\" should be \"from\"",
         "\"tourists\" should be \"tourist\""
       ],
       "correctIndex": 1,
-      "explanation": "Passive: was + past participle (visited)."
+      "explanation": "Present simple passive: is + past participle (visited)."
     },
     {
       "id": "g6-fin-03-16",
@@ -360,15 +360,15 @@
     },
     {
       "id": "g6-fin-03-30",
-      "prompt": "Find the mistake:\n\"The scarves on this stall were weave by local women.\"\nWhich correction is right?",
+      "prompt": "Find the mistake:\n\"The scarves on this stall are weave by local women.\"\nWhich correction is right?",
       "options": [
         "\"weave\" should be \"woven\"",
-        "\"were\" should be \"was\"",
+        "\"are\" should be \"is\"",
         "\"local\" should be \"locals\"",
         "\"by\" should be \"for\""
       ],
       "correctIndex": 0,
-      "explanation": "Passive: were + past participle (woven)."
+      "explanation": "Present simple passive: are + past participle (woven)."
     }
   ]
 }

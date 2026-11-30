@@ -63,7 +63,7 @@
       "prompt": "MUSEUM TRIP: Bring a packed lunch and water. There is no cafe at the museum.\n\nWhy must pupils bring lunch?",
       "options": [
         "They must give food to the guide.",
-        "There is no cafe at the museum.",
+        "They cannot buy lunch at the museum cafe.",
         "The trip finishes before lunch.",
         "Food is not allowed on the trip."
       ],
@@ -216,7 +216,7 @@
     },
     {
       "id": "g6-mid-02-18",
-      "prompt": "LOST PROPERTY: A green lunchbox was found near the playground. Describe its contents to the office staff to collect it.\n\nHow can the owner collect the lunchbox?",
+      "prompt": "LOST PROPERTY: Someone found a green lunchbox near the playground. Describe its contents to the office staff to collect it.\n\nHow can the owner collect the lunchbox?",
       "options": [
         "Search the classroom.",
         "Describe what is inside it.",
@@ -351,7 +351,7 @@
       "prompt": "CLASS MESSAGE: The deadline for the poster is now Sunday, two days later than planned.\n\nWhat does the message mean?",
       "options": [
         "The deadline has not changed.",
-        "The poster has been cancelled.",
+        "The teacher has cancelled the poster task.",
         "Pupils have extra time for the poster.",
         "Pupils must finish two days earlier."
       ],

@@ -264,7 +264,7 @@
     },
     {
       "id": "g6-fin-02-22",
-      "prompt": "These colourful bags were made from ____ plastic bottles.",
+      "prompt": "These colourful bags are made from ____ plastic bottles.",
       "options": [
         "lunar",
         "polluted",
@@ -336,7 +336,7 @@
     },
     {
       "id": "g6-fin-02-28",
-      "prompt": "THE SWAP SHOP\nClothes that nobody chose were sent to a factory, where they were processed and ____ into new fabric.\n\nWhich word best completes the gap?",
+      "prompt": "THE SWAP SHOP\nClothes that nobody chooses are sent to a factory, where they are processed and ____ into new fabric.\n\nWhich word best completes the gap?",
       "options": [
         "reduced",
         "wasted",
@@ -360,15 +360,15 @@
     },
     {
       "id": "g6-fin-02-30",
-      "prompt": "The children cleaned the park and sorted the plastic, glass and paper into different bins for ____.",
+      "prompt": "Which action is recycling rather than reusing?",
       "options": [
-        "wasting",
-        "polluting",
-        "recycling",
-        "decorating"
+        "Filling the same water bottle again.",
+        "Using an old jar to hold pencils.",
+        "Processing old paper into new cardboard.",
+        "Wearing a second-hand jacket."
       ],
       "correctIndex": 2,
-      "explanation": "Sorting materials into bins helps recycling."
+      "explanation": "Processing paper into a different product is recycling; the others use objects again."
     }
   ]
 }
