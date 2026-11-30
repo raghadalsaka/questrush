@@ -18,7 +18,7 @@ interface OptionStyle {
 }
 
 const OPTION_STYLES: Record<OptionState, OptionStyle> = {
-  open: { tile: 'border-rule bg-white text-ink enabled:hover:-translate-y-0.5 enabled:hover:border-ink enabled:hover:shadow-soft', letter: 'bg-ink', mark: null },
+  open: { tile: 'border-rule bg-white text-ink enabled:hover:border-ink enabled:hover:shadow-soft', letter: 'bg-ink', mark: null },
   'chosen-open': { tile: 'border-ink bg-parchment text-ink', letter: 'bg-ink', mark: null },
   correct: {
     tile: 'border-good bg-good-soft text-ink',
