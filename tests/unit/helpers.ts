@@ -36,7 +36,7 @@ export function makeLevel(slug: string, order: number, state: LevelState = 'open
   if (state === 'missing') {
     return { order, state, stage: null }
   }
-  return { order, state, stage: { slug, order, title: `Stage ${order}`, description: '', unlocked: state === 'open', questionCount: 3 } }
+  return { order, state, stage: { slug, term: 'final', order, title: `Stage ${order}`, description: '', unlocked: state === 'open', questionCount: 3 } }
 }
 
 export function makeResult(studentId: string, stageSlug: string, outcome: Result['outcome']): Result {

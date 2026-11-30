@@ -1,4 +1,8 @@
 {
   "title": "QuestRush",
-  "levels": 6
+  "currentTerm": "final",
+  "terms": [
+    { "slug": "midterm", "title": "Midterm", "levels": 6 },
+    { "slug": "final", "title": "Final", "levels": 6 }
+  ]
 }

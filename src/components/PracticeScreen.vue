@@ -15,7 +15,7 @@ const props = defineProps<{
 const level = levelForSlug(props.stageSlug)
 const stage = shallowRef<StageFile | null>(null)
 const loadError = ref('')
-const mapLink = computed(() => routeHash({ name: 'public', slug: props.classroomSlug }))
+const mapLink = computed(() => routeHash({ name: 'public', slug: props.classroomSlug, term: level?.stage?.term }))
 
 // Practice runs only in the browser and only for stages their file marks as unlocked.
 async function start(): Promise<void> {

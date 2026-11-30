@@ -23,6 +23,7 @@ const classroomSlug = computed(() =>
   route.value.name === 'classroom' || route.value.name === 'public' || route.value.name === 'practice' ? route.value.slug : '',
 )
 const practiceStageSlug = computed(() => (route.value.name === 'practice' ? route.value.stageSlug : ''))
+const termSlug = computed(() => (route.value.name === 'classroom' || route.value.name === 'public' ? (route.value.term ?? null) : null))
 
 watch(
   needsTeacher,
@@ -42,10 +43,10 @@ watch(
     <LoginScreen v-else-if="auth.state.value === 'signed-out'" />
     <ClassroomListScreen v-else-if="route.name === 'classrooms'" />
     <NewClassroomScreen v-else-if="route.name === 'new-classroom'" />
-    <ClassroomScreen v-else :key="classroomSlug" :classroom-slug="classroomSlug" />
+    <ClassroomScreen v-else :key="classroomSlug" :classroom-slug="classroomSlug" :term-slug="termSlug" />
     <SaveStatusBanner v-if="auth.state.value === 'signed-in'" />
   </template>
-  <PublicClassroomScreen v-else-if="route.name === 'public'" :key="classroomSlug" :classroom-slug="classroomSlug" />
+  <PublicClassroomScreen v-else-if="route.name === 'public'" :key="classroomSlug" :classroom-slug="classroomSlug" :term-slug="termSlug" />
   <PracticeScreen v-else-if="route.name === 'practice'" :key="`${classroomSlug}/${practiceStageSlug}`" :classroom-slug="classroomSlug" :stage-slug="practiceStageSlug" />
   <MessagePanel v-else title="Page not found" message="This link doesn't lead anywhere in QuestRush. Check the address and try again." />
 </template>

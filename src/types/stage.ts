@@ -1,8 +1,16 @@
 import type { Contest } from './contest.ts'
 
-export interface GameSettings {
+// A term is one map, such as the midterm or the final; only the current term can be played officially.
+export interface Term {
+  slug: string
   title: string
   levels: number
+}
+
+export interface GameSettings {
+  title: string
+  currentTerm: string
+  terms: Term[]
 }
 
 // A stage file is a Quizrush contest plus its place on the map and whether it can be played.
@@ -12,8 +20,10 @@ export interface StageFile extends Contest {
   unlocked: boolean
 }
 
+// term is the folder the stage file sits in under stages/.
 export interface StageInfo {
   slug: string
+  term: string
   order: number
   title: string
   description: string

@@ -1,4 +1,4 @@
-import type { GameCatalog, Level, StageInfo } from '../types/stage.ts'
+import type { GameCatalog, Level, StageInfo, Term } from '../types/stage.ts'
 import { describeError } from './errors.ts'
 import { validateGameSettings, validateStage } from './validateStage.ts'
 
@@ -18,7 +18,8 @@ function parse(file: JsonFile, errors: string[]): unknown {
   }
 }
 
-// Checks game.json and every stage file together: each stage is <slug>.json, and orders are unique and within the level count.
+// Checks game.json and every stage file together. Stage file names are <term>/<slug>.json: the folder is the term,
+// slugs are unique across terms (results are keyed by stage slug alone), and orders are unique within their term's levels.
 export function buildGameCatalog(settingsFile: JsonFile, stageFiles: readonly JsonFile[]): GameCatalogResult {
   const errors: string[] = []
   const settingsData = parse(settingsFile, errors)
@@ -38,20 +39,36 @@ export function buildGameCatalog(settingsFile: JsonFile, stageFiles: readonly Js
       continue
     }
     const { slug, order, title, description, unlocked, questions } = result.stage
-    if (file.name !== `${slug}.json`) {
-      errors.push(`${file.name}: the file must be named after its slug, ${slug}.json.`)
+    const folders = file.name.split('/')
+    if (folders.length !== 2) {
+      errors.push(`${file.name}: a stage file must sit in its term's folder, for example final/${slug}.json.`)
       continue
     }
-    const earlier = stages.find((stage) => stage.order === order)
+    const [term, fileName] = folders as [string, string]
+    if (fileName !== `${slug}.json`) {
+      errors.push(`${file.name}: the file must be named after its slug, ${term}/${slug}.json.`)
+      continue
+    }
+    const stageTerm = settings?.ok ? settings.settings.terms.find((candidate) => candidate.slug === term) : undefined
+    if (settings?.ok && stageTerm === undefined) {
+      errors.push(`${file.name}: folder "${term}" is not one of the terms in ${settingsFile.name}.`)
+      continue
+    }
+    const sameSlug = stages.find((stage) => stage.slug === slug)
+    if (sameSlug !== undefined) {
+      errors.push(`${file.name}: slug ${slug} is already used in the ${sameSlug.term} folder.`)
+      continue
+    }
+    const earlier = stages.find((stage) => stage.term === term && stage.order === order)
     if (earlier !== undefined) {
-      errors.push(`${file.name}: order ${order} is already used by ${earlier.slug}.json.`)
+      errors.push(`${file.name}: order ${order} is already used by ${term}/${earlier.slug}.json.`)
       continue
     }
-    if (settings?.ok && order > settings.settings.levels) {
-      errors.push(`${file.name}: order ${order} is past the ${settings.settings.levels} levels in ${settingsFile.name}.`)
+    if (stageTerm !== undefined && order > stageTerm.levels) {
+      errors.push(`${file.name}: order ${order} is past the ${stageTerm.levels} levels of the ${term} term in ${settingsFile.name}.`)
       continue
     }
-    stages.push({ slug, order, title, description, unlocked, questionCount: questions.length })
+    stages.push({ slug, term, order, title, description, unlocked, questionCount: questions.length })
   }
   if (errors.length > 0 || settings === null || !settings.ok) {
     return { ok: false, errors }
@@ -60,11 +77,11 @@ export function buildGameCatalog(settingsFile: JsonFile, stageFiles: readonly Js
   return { ok: true, catalog: { settings: settings.settings, stages } }
 }
 
-// Every level the game promises, in order; a level with no stage file yet is "missing".
-export function buildLevels(catalog: GameCatalog): Level[] {
-  return Array.from({ length: catalog.settings.levels }, (_, index) => {
+// Every level the term promises, in order; a level with no stage file yet is "missing".
+export function buildLevels(catalog: GameCatalog, term: Term): Level[] {
+  return Array.from({ length: term.levels }, (_, index) => {
     const order = index + 1
-    const stage = catalog.stages.find((candidate) => candidate.order === order) ?? null
+    const stage = catalog.stages.find((candidate) => candidate.term === term.slug && candidate.order === order) ?? null
     if (stage === null) {
       return { order, state: 'missing', stage }
     }

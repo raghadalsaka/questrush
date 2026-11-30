@@ -2,18 +2,21 @@
 import { computed, nextTick, onMounted, ref, watch } from 'vue'
 import { navigateTo } from '../composables/useHashRoute'
 import { usePublicClassroom } from '../composables/usePublicClassroom'
-import { levels } from '../services/game'
+import { useTermView } from '../composables/useTermView'
 import type { Student } from '../types/api'
 import { levelTitle } from '../utils/progress'
+import { routeHash } from '../utils/route'
 import AdventureMap from './AdventureMap.vue'
 import CreatorCredit from './CreatorCredit.vue'
 import MessagePanel from './MessagePanel.vue'
 import PawnPicker from './PawnPicker.vue'
 import StudentProgressPanel from './StudentProgressPanel.vue'
+import TermPicker from './TermPicker.vue'
 import BrandIcon from './BrandIcon.vue'
 
 const props = defineProps<{
   classroomSlug: string
+  termSlug: string | null
 }>()
 
 const { classroom, error, load } = usePublicClassroom(props.classroomSlug)
@@ -22,9 +25,14 @@ const lockedNotice = ref('')
 const hiddenStudents = ref<readonly Student[]>([])
 const progressPanel = ref<InstanceType<typeof StudentProgressPanel> | null>(null)
 
-const selectedStudent = computed(() => classroom.value?.students.find((student) => student.id === selectedId.value) ?? null)
+const { viewTerm, viewLevels, termStudents } = useTermView(() => props.termSlug, () => classroom.value)
+const selectedStudent = computed(() => termStudents.value.find((student) => student.id === selectedId.value) ?? null)
 
 onMounted(load)
+
+watch(viewTerm, () => {
+  lockedNotice.value = ''
+})
 
 // On a phone the panel sits below the map, so bring the chosen student's progress into view.
 watch(selectedId, async (id) => {
@@ -39,7 +47,7 @@ watch(selectedId, async (id) => {
 })
 
 function selectLevel(order: number): void {
-  const level = levels.find((candidate) => candidate.order === order)
+  const level = viewLevels.value.find((candidate) => candidate.order === order)
   if (level === undefined) {
     return
   }
@@ -65,6 +73,13 @@ function pickHidden(studentId: string): void {
     <button type="button" class="btn btn-primary" @click="load()">Try Again</button>
   </MessagePanel>
   <p v-else-if="classroom === null" class="p-8 text-xl" role="status">Loading…</p>
+  <main v-else-if="viewTerm === null" class="mx-auto grid max-w-4xl content-start gap-6 px-4 py-8">
+    <header class="flex flex-wrap items-center justify-between gap-4">
+      <a :href="routeHash({ name: 'classrooms' })" class="link-back">All classes</a>
+      <CreatorCredit />
+    </header>
+    <TermPicker :classroom-name="classroom.name" :classroom-slug="classroomSlug" route-name="public" />
+  </main>
   <main v-else class="grid gap-4 px-3 py-4 lg:grid-cols-[minmax(0,1fr)_28rem] lg:px-6">
     <header class="lg:col-span-2">
       <h1 class="brand-kicker text-xl"><BrandIcon />QuestRush</h1>
@@ -76,9 +91,9 @@ function pickHidden(studentId: string): void {
 
     <section class="grid content-start gap-3" aria-label="Adventure map">
       <AdventureMap
-        :levels="levels"
+        :levels="viewLevels"
         :current-stage-slug="classroom.currentStageSlug"
-        :students="classroom.students"
+        :students="termStudents"
         :results="classroom.results"
         :selected-student-id="selectedId"
         @select-student="toggleSelected"
@@ -95,12 +110,16 @@ function pickHidden(studentId: string): void {
       <section class="panel p-4" aria-labelledby="classroom-name">
         <p class="text-base font-bold text-ink-soft">Classroom</p>
         <h2 id="classroom-name" class="font-display text-3xl leading-tight font-extrabold">{{ classroom.name }}</h2>
+        <div class="mt-2 flex flex-wrap items-center justify-between gap-2">
+          <p class="font-display text-2xl font-extrabold text-ink-soft">{{ viewTerm.title }}</p>
+          <a :href="routeHash({ name: 'public', slug: classroomSlug })" class="btn btn-small">Change Exam</a>
+        </div>
       </section>
       <StudentProgressPanel
         v-if="selectedStudent !== null"
         ref="progressPanel"
         :student="selectedStudent"
-        :levels="levels"
+        :levels="viewLevels"
         :results="classroom.results"
         @show-everyone="selectedId = null"
       />

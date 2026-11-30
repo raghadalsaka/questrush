@@ -2,7 +2,7 @@
 import { computed } from 'vue'
 import { injectClassroom } from '../composables/useTeacherClassroom'
 import { api } from '../services/api'
-import { catalog, levelForSlug, levels } from '../services/game'
+import { currentLevels, currentTerm } from '../services/game'
 import type { Level, StageInfo } from '../types/stage'
 import { levelTitle, STAGE_MARKS } from '../utils/progress'
 import { eligibleStudents, questionShortage } from '../utils/selection'
@@ -22,7 +22,7 @@ interface Readiness {
 }
 
 const rows = computed<{ level: Level; readiness: Readiness | null }[]>(() =>
-  levels.map((level) => ({ level, readiness: level.stage === null ? null : readiness(level.stage) })),
+  currentLevels.map((level) => ({ level, readiness: level.stage === null ? null : readiness(level.stage) })),
 )
 
 // Before the session: unused questions in the stage file against students still without a result.
@@ -56,7 +56,8 @@ async function startSession(stage: StageInfo): Promise<void> {
   if (classroom === null || !(await teacher.run(() => api.openSession(classroom.slug, stage.slug)))) {
     return
   }
-  const current = classroom.progress.currentStageSlug === null ? null : levelForSlug(classroom.progress.currentStageSlug)
+  // A current stage from a past term isn't on this map, so the class moves to the first stage played here.
+  const current = currentLevels.find((level) => level.stage !== null && level.stage.slug === classroom.progress.currentStageSlug) ?? null
   if (current === null || current.order < stage.order) {
     await teacher.run(() => api.setCurrentStage(classroom.slug, stage.slug))
   }
@@ -75,7 +76,7 @@ async function makeCurrent(stage: StageInfo): Promise<void> {
   <section class="grid gap-4" aria-labelledby="levels-heading">
     <div>
       <h2 id="levels-heading" class="font-display text-2xl font-extrabold">Stages</h2>
-      <p class="text-base text-ink-soft">{{ catalog.settings.title }} has {{ levels.length }} levels. Stages come from the site's stage files.</p>
+      <p class="text-base text-ink-soft">The {{ currentTerm.title }} has {{ currentLevels.length }} levels. Stages come from the site's stage files.</p>
     </div>
     <ol class="grid gap-3">
       <li

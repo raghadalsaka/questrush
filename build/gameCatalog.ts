@@ -8,14 +8,14 @@ import { buildGameCatalog } from '../src/utils/gameCatalog.ts'
 const VIRTUAL_ID: string = 'virtual:game-catalog'
 const RESOLVED_ID: string = `\0${VIRTUAL_ID}`
 
-// Reads public/game.json and public/stages/*.json at build time; any invalid file fails the build, like Quizrush's catalog.
+// Reads public/game.json and public/stages/<term>/*.json at build time; any invalid file fails the build, like Quizrush's catalog.
 export function gameCatalog(): Plugin {
   let publicDir = ''
 
   async function readCatalog(): Promise<GameCatalog> {
     const stagesDir = path.join(publicDir, STAGES_DIR)
-    const [entries, settingsText] = await Promise.all([readdir(stagesDir), readFile(path.join(publicDir, GAME_SETTINGS_FILE), 'utf8')])
-    const names = entries.filter((name) => name.endsWith('.json')).sort()
+    const [entries, settingsText] = await Promise.all([readdir(stagesDir, { recursive: true }), readFile(path.join(publicDir, GAME_SETTINGS_FILE), 'utf8')])
+    const names = entries.filter((name) => name.endsWith('.json')).map((name) => name.split(path.sep).join('/')).sort()
     const stageFiles = await Promise.all(names.map(async (name) => ({ name, text: await readFile(path.join(stagesDir, name), 'utf8') })))
     const settingsFile = { name: GAME_SETTINGS_FILE, text: settingsText }
     const result = buildGameCatalog(settingsFile, stageFiles)
@@ -43,7 +43,7 @@ export function gameCatalog(): Plugin {
       server.watcher.on('all', (_event, file) => {
         const resolved = path.resolve(file)
         const isSettings = resolved === path.join(publicDir, GAME_SETTINGS_FILE)
-        const isStage = resolved.endsWith('.json') && path.dirname(resolved) === path.join(publicDir, STAGES_DIR)
+        const isStage = resolved.endsWith('.json') && resolved.startsWith(path.join(publicDir, STAGES_DIR) + path.sep)
         if (!isSettings && !isStage) {
           return
         }

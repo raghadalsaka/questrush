@@ -1,9 +1,11 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, provide, ref, watch } from 'vue'
+import { navigateTo } from '../composables/useHashRoute'
 import { useOfficialSession } from '../composables/useOfficialSession'
 import { classroomKey, useTeacherClassroom } from '../composables/useTeacherClassroom'
+import { useTermView } from '../composables/useTermView'
 import { api, publicLink, studentLinkThisDeviceOnly } from '../services/api'
-import { levels } from '../services/game'
+import { currentTerm } from '../services/game'
 import { routeHash } from '../utils/route'
 import AdventureMap from './AdventureMap.vue'
 import LevelsPanel from './LevelsPanel.vue'
@@ -13,6 +15,7 @@ import SessionPanel from './SessionPanel.vue'
 import StudentEditor from './StudentEditor.vue'
 import StudentList from './StudentList.vue'
 import StudentProgressPanel from './StudentProgressPanel.vue'
+import TermPicker from './TermPicker.vue'
 
 type Tab = 'session' | 'stages' | 'students'
 
@@ -20,6 +23,7 @@ const TAB_LABELS: Record<Tab, string> = { session: 'Session', stages: 'Stages', 
 
 const props = defineProps<{
   classroomSlug: string
+  termSlug: string | null
 }>()
 
 const teacher = useTeacherClassroom(props.classroomSlug)
@@ -32,14 +36,19 @@ const studentList = ref<InstanceType<typeof StudentList> | null>(null)
 
 const classroom = computed(() => teacher.classroom.value)
 const session = computed(() => teacher.activeSession.value)
-const selectedStudent = computed(() => classroom.value?.students.find((student) => student.id === selectedId.value) ?? null)
+const { viewTerm, viewLevels, termStudents } = useTermView(() => props.termSlug, () => classroom.value)
+const selectedStudent = computed(() => termStudents.value.find((student) => student.id === selectedId.value) ?? null)
 const tabs = computed<Tab[]>(() => (session.value === null ? ['stages', 'students'] : ['session', 'stages', 'students']))
 const shareLink = computed(() => (classroom.value === null ? '' : publicLink(classroom.value.slug)))
 
+// Official play is only on the current term, so an open session also brings its map into view.
 watch(
   () => session.value?.id ?? null,
   (id) => {
     tab.value = id === null ? (tab.value === 'session' ? 'stages' : tab.value) : 'session'
+    if (id !== null && viewTerm.value?.slug !== currentTerm.slug) {
+      navigateTo({ name: 'classroom', slug: props.classroomSlug, term: currentTerm.slug })
+    }
   },
 )
 
@@ -71,10 +80,17 @@ function setAbsent(studentId: string, absent: boolean): void {
     </div>
   </MessagePanel>
   <p v-else-if="classroom === null" class="p-8 text-xl" role="status">Loading…</p>
+  <main v-else-if="viewTerm === null" class="mx-auto grid max-w-4xl content-start gap-6 px-4 py-8">
+    <a :href="routeHash({ name: 'classrooms' })" class="link-back justify-self-start">All classrooms</a>
+    <TermPicker :classroom-name="classroom.name" :classroom-slug="classroomSlug" route-name="classroom" />
+  </main>
   <main v-else class="grid gap-4 px-3 py-4 lg:grid-cols-[minmax(0,1fr)_30rem] lg:px-6">
     <header class="flex flex-wrap items-center gap-x-6 gap-y-2 lg:col-span-2">
       <a :href="routeHash({ name: 'classrooms' })" class="link-back">All classrooms</a>
-      <h1 class="flex-1 font-display text-4xl leading-tight font-extrabold">{{ classroom.name }}</h1>
+      <h1 class="flex-1 font-display text-4xl leading-tight font-extrabold">
+        {{ classroom.name }} <span class="text-ink-soft">· {{ viewTerm.title }}</span>
+      </h1>
+      <a :href="routeHash({ name: 'classroom', slug: classroom.slug })" class="btn btn-small">Change Exam</a>
       <div class="flex flex-wrap items-center gap-2">
         <span class="text-base text-ink-soft">Student link:</span>
         <a :href="shareLink" target="_blank" rel="noopener" class="btn btn-small">Open</a>
@@ -84,8 +100,8 @@ function setAbsent(studentId: string, absent: boolean): void {
 
     <section class="grid content-start gap-3" aria-label="Adventure map">
       <AdventureMap
-        :levels="levels"
-        :students="classroom.students"
+        :levels="viewLevels"
+        :students="termStudents"
         :results="classroom.results"
         :selected-student-id="selectedId"
         :active-stage-slug="session?.stageSlug ?? null"
@@ -111,7 +127,7 @@ function setAbsent(studentId: string, absent: boolean): void {
       <StudentProgressPanel
         v-if="selectedStudent !== null"
         :student="selectedStudent"
-        :levels="levels"
+        :levels="viewLevels"
         :results="classroom.results"
         @show-everyone="selectedId = null"
       >
@@ -138,12 +154,16 @@ function setAbsent(studentId: string, absent: boolean): void {
           <SessionPanel :session="official" />
         </div>
         <div v-else-if="tab === 'stages'" role="tabpanel">
-          <LevelsPanel @session-started="tab = 'session'" />
+          <p v-if="viewTerm.slug !== currentTerm.slug" class="notice border-locked bg-locked-soft">
+            The {{ viewTerm.title }} is view-only. Official sessions run on the
+            <a :href="routeHash({ name: 'classroom', slug: classroom.slug, term: currentTerm.slug })" class="font-bold underline">{{ currentTerm.title }}</a>.
+          </p>
+          <LevelsPanel v-else @session-started="tab = 'session'" />
         </div>
         <div v-else role="tabpanel" class="grid gap-6">
           <StudentList
             ref="studentList"
-            :students="classroom.students"
+            :students="termStudents"
             :results="classroom.results"
             :selected-id="selectedId"
             :stage-slug="session?.stageSlug ?? null"

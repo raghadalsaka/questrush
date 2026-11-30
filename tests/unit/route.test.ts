@@ -6,7 +6,9 @@ describe('hash routes', () => {
     { name: 'classrooms' },
     { name: 'new-classroom' },
     { name: 'classroom', slug: 'demo-year-3-explorers' },
+    { name: 'classroom', slug: 'demo-year-3-explorers', term: 'midterm' },
     { name: 'public', slug: 'demo-year-3-explorers-2' },
+    { name: 'public', slug: 'demo-year-3-explorers-2', term: 'final' },
     { name: 'practice', slug: 'demo-year-3-explorers-2', stageSlug: 'addition-harbour' },
   ]
 
@@ -20,7 +22,7 @@ describe('hash routes', () => {
   })
 
   it('rejects unknown paths and unsafe segments', () => {
-    expect(parseHash('#/p/abc/edit')).toEqual({ name: 'not-found' })
+    expect(parseHash('#/p/abc/final/edit')).toEqual({ name: 'not-found' })
     expect(parseHash('#/c/../secrets')).toEqual({ name: 'not-found' })
   })
 

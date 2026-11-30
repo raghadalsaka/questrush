@@ -90,6 +90,18 @@ export function finishedStageSlugs(students: readonly Student[], results: readon
   return finished
 }
 
+// Stars count only the correct answers on the shown term's stages, so each term starts everyone at zero.
+export function withTermStars(students: readonly Student[], results: readonly Result[], levels: readonly Level[]): Student[] {
+  const termSlugs = new Set(levels.flatMap((level) => (level.stage === null ? [] : [level.stage.slug])))
+  const stars = new Map<string, number>()
+  for (const result of results) {
+    if (result.outcome === 'correct' && termSlugs.has(result.stageSlug)) {
+      stars.set(result.studentId, (stars.get(result.studentId) ?? 0) + 1)
+    }
+  }
+  return students.map((student) => ({ ...student, points: stars.get(student.id) ?? 0 }))
+}
+
 export function starsLabel(points: number): string {
   return points === 1 ? '1 star' : `${points} stars`
 }

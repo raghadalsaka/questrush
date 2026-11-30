@@ -1,4 +1,5 @@
 import { STAGES_DIR } from '../config'
+import { levelForSlug } from './game'
 import type { StageLoadResult } from '../types/stage'
 import { describeError } from '../utils/errors'
 import { validateStage } from '../utils/validateStage'
@@ -22,7 +23,11 @@ export function loadStage(slug: string): Promise<StageLoadResult> {
 }
 
 async function fetchStage(slug: string): Promise<StageLoadResult> {
-  const url = `${import.meta.env.BASE_URL}${STAGES_DIR}/${slug}.json`
+  const term = levelForSlug(slug)?.stage?.term
+  if (term === undefined) {
+    return { ok: false, errors: [`No stage file for ${slug} was published with this site.`] }
+  }
+  const url = `${import.meta.env.BASE_URL}${STAGES_DIR}/${term}/${slug}.json`
   let response: Response
   try {
     // no-cache revalidates with the server, so an edited stage file is not hidden behind a CDN or browser cache.
