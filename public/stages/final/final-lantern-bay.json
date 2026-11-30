@@ -1,0 +1,374 @@
+{
+  "title": "Lantern Bay",
+  "slug": "final-lantern-bay",
+  "order": 1,
+  "description": "Final vocabulary: celebrations, culture, history and people. Choose the word that fits new sentences, definitions and short texts.",
+  "unlocked": true,
+  "settings": {
+    "secondsPerQuestion": 60,
+    "defaultQuestionsPerTeam": 5,
+    "allowCrossTeamRepeats": false
+  },
+  "questions": [
+    {
+      "id": "g6-fin-01-01",
+      "prompt": "In some countries, the spring festival moves to a different date every year because it follows the ____ calendar, which is based on the moon.",
+      "options": [
+        "national",
+        "lunar",
+        "solar",
+        "modern"
+      ],
+      "correctIndex": 1,
+      "explanation": "A calendar based on the moon is a lunar calendar."
+    },
+    {
+      "id": "g6-fin-01-02",
+      "prompt": "During the night parade, every child carried a paper ____ with a small light inside.",
+      "options": [
+        "firework",
+        "lantern",
+        "dragon",
+        "collar"
+      ],
+      "correctIndex": 1,
+      "explanation": "A lantern is a light inside a paper or glass cover that you can carry."
+    },
+    {
+      "id": "g6-fin-01-03",
+      "prompt": "Giving sweets to neighbours at the end of Ramadan is a ____ that our family has followed for many years.",
+      "options": [
+        "climate",
+        "gesture",
+        "tradition",
+        "status"
+      ],
+      "correctIndex": 2,
+      "explanation": "A custom passed down over many years is a tradition."
+    },
+    {
+      "id": "g6-fin-01-04",
+      "prompt": "In many cultures, an olive branch is used to ____ peace and friendship.",
+      "options": [
+        "recycle",
+        "decorate",
+        "symbolise",
+        "celebrate"
+      ],
+      "correctIndex": 2,
+      "explanation": "To symbolise something is to stand for an idea."
+    },
+    {
+      "id": "g6-fin-01-05",
+      "prompt": "In Ancient Egypt, the ____ ruled the whole country and was treated like a god.",
+      "options": [
+        "nephew",
+        "teenager",
+        "pharaoh",
+        "toddler"
+      ],
+      "correctIndex": 2,
+      "explanation": "A pharaoh was a ruler of Ancient Egypt."
+    },
+    {
+      "id": "g6-fin-01-06",
+      "prompt": "In Ancient Rome, only people with a high ____ in society were allowed to wear purple clothes.",
+      "options": [
+        "lantern",
+        "gesture",
+        "habitat",
+        "status"
+      ],
+      "correctIndex": 3,
+      "explanation": "Status is a person's position or importance in society."
+    },
+    {
+      "id": "g6-fin-01-07",
+      "prompt": "My grandfather has lived through many difficult times, and his advice is always full of ____.",
+      "options": [
+        "wisdom",
+        "pollution",
+        "wealth",
+        "status"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wisdom is good judgement that comes from long experience."
+    },
+    {
+      "id": "g6-fin-01-08",
+      "prompt": "Lina's brother has just had a baby boy. The baby is Lina's ____.",
+      "options": [
+        "nephew",
+        "cousin",
+        "uncle",
+        "niece"
+      ],
+      "correctIndex": 0,
+      "explanation": "Your brother's or sister's son is your nephew; a niece is a girl."
+    },
+    {
+      "id": "g6-fin-01-09",
+      "prompt": "My little cousin is eighteen months old and takes small, wobbly steps around the room. She is a ____.",
+      "options": [
+        "adult",
+        "pharaoh",
+        "toddler",
+        "teenager"
+      ],
+      "correctIndex": 2,
+      "explanation": "A toddler is a very young child who is learning to walk."
+    },
+    {
+      "id": "g6-fin-01-10",
+      "prompt": "My brother is fifteen years old, so he is a ____.",
+      "options": [
+        "pharaoh",
+        "toddler",
+        "baby",
+        "teenager"
+      ],
+      "correctIndex": 3,
+      "explanation": "Someone aged thirteen to nineteen is a teenager."
+    },
+    {
+      "id": "g6-fin-01-11",
+      "prompt": "The ____ man walked slowly with a stick and talked about life in the village eighty years ago.",
+      "options": [
+        "formal",
+        "young",
+        "lunar",
+        "elderly"
+      ],
+      "correctIndex": 3,
+      "explanation": "Elderly describes a person who is old."
+    },
+    {
+      "id": "g6-fin-01-12",
+      "prompt": "Nodding your head to say yes is a ____.",
+      "options": [
+        "status",
+        "collar",
+        "continent",
+        "gesture"
+      ],
+      "correctIndex": 3,
+      "explanation": "A gesture is a movement of the body that shows a meaning."
+    },
+    {
+      "id": "g6-fin-01-13",
+      "prompt": "A wedding is a special ____ when the whole family gets together.",
+      "options": [
+        "gesture",
+        "occasion",
+        "habitat",
+        "climate"
+      ],
+      "correctIndex": 1,
+      "explanation": "An occasion is a special event or time."
+    },
+    {
+      "id": "g6-fin-01-14",
+      "prompt": "Africa is a huge ____ with more than fifty countries.",
+      "options": [
+        "continent",
+        "climate",
+        "festival",
+        "habitat"
+      ],
+      "correctIndex": 0,
+      "explanation": "A continent is one of the very large areas of land on Earth."
+    },
+    {
+      "id": "g6-fin-01-15",
+      "prompt": "The merchant had great ____: he owned three houses, many camels and boxes of gold coins.",
+      "options": [
+        "wealth",
+        "gesture",
+        "wisdom",
+        "pollution"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wealth means a large amount of money and property."
+    },
+    {
+      "id": "g6-fin-01-16",
+      "prompt": "My aunts, uncles and cousins are all my ____.",
+      "options": [
+        "pharaohs",
+        "toddlers",
+        "teenagers",
+        "relatives"
+      ],
+      "correctIndex": 3,
+      "explanation": "Relatives are members of your family."
+    },
+    {
+      "id": "g6-fin-01-17",
+      "prompt": "Before the party, we ____ the classroom with paper flowers and balloons.",
+      "options": [
+        "symbolised",
+        "recycled",
+        "polluted",
+        "decorated"
+      ],
+      "correctIndex": 3,
+      "explanation": "To decorate is to make a place look attractive for an event."
+    },
+    {
+      "id": "g6-fin-01-18",
+      "prompt": "At midnight, colourful ____ exploded in the sky with loud bangs.",
+      "options": [
+        "fireworks",
+        "dragons",
+        "lanterns",
+        "collars"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fireworks explode in the sky with light and noise."
+    },
+    {
+      "id": "g6-fin-01-19",
+      "prompt": "In the New Year parade, twelve dancers moved together under a long, colourful ____ costume with a huge head.",
+      "options": [
+        "dragon",
+        "collar",
+        "lantern",
+        "jewellery"
+      ],
+      "correctIndex": 0,
+      "explanation": "The dragon dance uses a long costume with a large head."
+    },
+    {
+      "id": "g6-fin-01-20",
+      "prompt": "Many families ____ the end of the school year with a picnic in the park.",
+      "options": [
+        "symbolise",
+        "recycle",
+        "celebrate",
+        "waste"
+      ],
+      "correctIndex": 2,
+      "explanation": "To celebrate is to do something enjoyable for a special event."
+    },
+    {
+      "id": "g6-fin-01-21",
+      "prompt": "The museum displayed gold ____ worn by Egyptian queens, such as bracelets and earrings.",
+      "options": [
+        "wisdom",
+        "jewellery",
+        "uniform",
+        "fabric"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bracelets and earrings are types of jewellery."
+    },
+    {
+      "id": "g6-fin-01-22",
+      "prompt": "The ____ pyramids were built more than four thousand years ago.",
+      "options": [
+        "ancient",
+        "lunar",
+        "modern",
+        "elderly"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ancient means from a very long time ago; elderly is used for people."
+    },
+    {
+      "id": "g6-fin-01-23",
+      "prompt": "The same bread recipe has been passed down through every ____ of our family: from my great-grandmother to my mother.",
+      "options": [
+        "generation",
+        "occasion",
+        "gesture",
+        "continent"
+      ],
+      "correctIndex": 0,
+      "explanation": "A generation is all the people of about the same age in a family."
+    },
+    {
+      "id": "g6-fin-01-24",
+      "prompt": "Eating dates to break the fast is a common ____ in many homes during Ramadan.",
+      "options": [
+        "collar",
+        "custom",
+        "habitat",
+        "pollution"
+      ],
+      "correctIndex": 1,
+      "explanation": "A custom is a usual way of doing something in a culture."
+    },
+    {
+      "id": "g6-fin-01-25",
+      "prompt": "THE MOON FESTIVAL\nAt the Moon Festival, families meet to share sweet, round cakes. For many people, the round shape of the cakes is used to ____ the full moon and the idea of being together.\n\nWhich word best completes the gap?",
+      "options": [
+        "recycle",
+        "welcome",
+        "symbolise",
+        "decorate"
+      ],
+      "correctIndex": 2,
+      "explanation": "The round cakes stand for the full moon, so they symbolise it."
+    },
+    {
+      "id": "g6-fin-01-26",
+      "prompt": "THE MOON FESTIVAL\nAfter dinner, the children carry bright paper lights in the garden, and the older relatives tell stories and share the ____ they have gained over many years.\n\nWhich word best completes the gap?",
+      "options": [
+        "tradition",
+        "wisdom",
+        "wealth",
+        "status"
+      ],
+      "correctIndex": 1,
+      "explanation": "Knowledge gained over many years of experience is wisdom."
+    },
+    {
+      "id": "g6-fin-01-27",
+      "prompt": "My great-grandmother is ninety-two. She is the most ____ member of our family.",
+      "options": [
+        "lunar",
+        "elderly",
+        "ancient",
+        "modern"
+      ],
+      "correctIndex": 1,
+      "explanation": "Use elderly for an old person; ancient is used for very old things and times."
+    },
+    {
+      "id": "g6-fin-01-28",
+      "prompt": "In many countries, you become an ____ when you are eighteen.",
+      "options": [
+        "teenager",
+        "nephew",
+        "adult",
+        "toddler"
+      ],
+      "correctIndex": 2,
+      "explanation": "An adult is a fully grown person."
+    },
+    {
+      "id": "g6-fin-01-29",
+      "prompt": "The family wore their best clothes because Eid is an important ____.",
+      "options": [
+        "habitat",
+        "continent",
+        "emission",
+        "occasion"
+      ],
+      "correctIndex": 3,
+      "explanation": "A special event like Eid is an occasion."
+    },
+    {
+      "id": "g6-fin-01-30",
+      "prompt": "Our school ____ the new students with music and flowers on their first day.",
+      "options": [
+        "polluted",
+        "welcomed",
+        "symbolised",
+        "wasted"
+      ],
+      "correctIndex": 1,
+      "explanation": "To welcome someone is to greet them in a friendly way."
+    }
+  ]
+}

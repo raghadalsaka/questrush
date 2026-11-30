@@ -1,0 +1,374 @@
+{
+  "title": "Storyteller Falls",
+  "slug": "final-storyteller-falls",
+  "order": 6,
+  "description": "Read new passages about traditions, history and the environment for detail, reasons, meaning in context and the main message.",
+  "unlocked": true,
+  "settings": {
+    "secondsPerQuestion": 60,
+    "defaultQuestionsPerTeam": 5,
+    "allowCrossTeamRepeats": false
+  },
+  "questions": [
+    {
+      "id": "g6-fin-06-01",
+      "prompt": "GRANDMOTHER'S LANTERN\nEvery year before the lantern festival, Mei's grandmother made a paper lantern by hand. This year her fingers were too stiff to fold the paper, so Mei offered to help. At first, Mei wanted to buy a plastic lantern from the market because it looked brighter and would be quicker. Her grandmother smiled and explained that the lantern was not just a decoration: it symbolised the family's hopes for the new year. She explained each step slowly while Mei cut and glued the paper. The first lantern tore, and Mei felt like giving up. Her grandmother showed her how to make the frame stronger with thin pieces of bamboo. On the night of the festival, Mei's lantern was smaller than the ones in the shops, but her toddler cousin could not stop pointing at it. Mei decided to write down her grandmother's instructions so that the tradition would not be lost.\n\nWhy did Mei help her grandmother this year?",
+      "options": [
+        "The market had no lanterns.",
+        "Her cousin wanted a lantern.",
+        "Her teacher asked her to.",
+        "Her grandmother could not fold the paper easily."
+      ],
+      "correctIndex": 3,
+      "explanation": "Her grandmother's fingers were too stiff to fold the paper."
+    },
+    {
+      "id": "g6-fin-06-02",
+      "prompt": "GRANDMOTHER'S LANTERN\nEvery year before the lantern festival, Mei's grandmother made a paper lantern by hand. This year her fingers were too stiff to fold the paper, so Mei offered to help. At first, Mei wanted to buy a plastic lantern from the market because it looked brighter and would be quicker. Her grandmother smiled and explained that the lantern was not just a decoration: it symbolised the family's hopes for the new year. She explained each step slowly while Mei cut and glued the paper. The first lantern tore, and Mei felt like giving up. Her grandmother showed her how to make the frame stronger with thin pieces of bamboo. On the night of the festival, Mei's lantern was smaller than the ones in the shops, but her toddler cousin could not stop pointing at it. Mei decided to write down her grandmother's instructions so that the tradition would not be lost.\n\nWhy did Mei first want to buy a lantern?",
+      "options": [
+        "It looked brighter and would take less time.",
+        "Paper lanterns were not allowed.",
+        "It was cheaper than paper.",
+        "Her grandmother told her to."
+      ],
+      "correctIndex": 0,
+      "explanation": "The text says it looked brighter and would be quicker."
+    },
+    {
+      "id": "g6-fin-06-03",
+      "prompt": "GRANDMOTHER'S LANTERN\nEvery year before the lantern festival, Mei's grandmother made a paper lantern by hand. This year her fingers were too stiff to fold the paper, so Mei offered to help. At first, Mei wanted to buy a plastic lantern from the market because it looked brighter and would be quicker. Her grandmother smiled and explained that the lantern was not just a decoration: it symbolised the family's hopes for the new year. She explained each step slowly while Mei cut and glued the paper. The first lantern tore, and Mei felt like giving up. Her grandmother showed her how to make the frame stronger with thin pieces of bamboo. On the night of the festival, Mei's lantern was smaller than the ones in the shops, but her toddler cousin could not stop pointing at it. Mei decided to write down her grandmother's instructions so that the tradition would not be lost.\n\nWhat did the lantern symbolise for the grandmother?",
+      "options": [
+        "Mei's skill at art.",
+        "The beauty of the market.",
+        "The end of the festival.",
+        "The family's hopes for the new year."
+      ],
+      "correctIndex": 3,
+      "explanation": "She said it symbolised the family's hopes for the new year."
+    },
+    {
+      "id": "g6-fin-06-04",
+      "prompt": "GRANDMOTHER'S LANTERN\nEvery year before the lantern festival, Mei's grandmother made a paper lantern by hand. This year her fingers were too stiff to fold the paper, so Mei offered to help. At first, Mei wanted to buy a plastic lantern from the market because it looked brighter and would be quicker. Her grandmother smiled and explained that the lantern was not just a decoration: it symbolised the family's hopes for the new year. She explained each step slowly while Mei cut and glued the paper. The first lantern tore, and Mei felt like giving up. Her grandmother showed her how to make the frame stronger with thin pieces of bamboo. On the night of the festival, Mei's lantern was smaller than the ones in the shops, but her toddler cousin could not stop pointing at it. Mei decided to write down her grandmother's instructions so that the tradition would not be lost.\n\nHow did they solve the problem of the torn lantern?",
+      "options": [
+        "They made the frame stronger with bamboo.",
+        "They asked Mei's cousin for help.",
+        "They used more glue.",
+        "They bought a plastic lantern."
+      ],
+      "correctIndex": 0,
+      "explanation": "The grandmother showed Mei how to strengthen the frame with bamboo."
+    },
+    {
+      "id": "g6-fin-06-05",
+      "prompt": "GRANDMOTHER'S LANTERN\nEvery year before the lantern festival, Mei's grandmother made a paper lantern by hand. This year her fingers were too stiff to fold the paper, so Mei offered to help. At first, Mei wanted to buy a plastic lantern from the market because it looked brighter and would be quicker. Her grandmother smiled and explained that the lantern was not just a decoration: it symbolised the family's hopes for the new year. She explained each step slowly while Mei cut and glued the paper. The first lantern tore, and Mei felt like giving up. Her grandmother showed her how to make the frame stronger with thin pieces of bamboo. On the night of the festival, Mei's lantern was smaller than the ones in the shops, but her toddler cousin could not stop pointing at it. Mei decided to write down her grandmother's instructions so that the tradition would not be lost.\n\nWhat did Mei decide to do at the end?",
+      "options": [
+        "Sell lanterns at the market.",
+        "Stop making lanterns.",
+        "Write down the instructions to keep the tradition alive.",
+        "Buy a bigger lantern next year."
+      ],
+      "correctIndex": 2,
+      "explanation": "She wrote the instructions so the tradition would not be lost."
+    },
+    {
+      "id": "g6-fin-06-06",
+      "prompt": "GRANDMOTHER'S LANTERN\nEvery year before the lantern festival, Mei's grandmother made a paper lantern by hand. This year her fingers were too stiff to fold the paper, so Mei offered to help. At first, Mei wanted to buy a plastic lantern from the market because it looked brighter and would be quicker. Her grandmother smiled and explained that the lantern was not just a decoration: it symbolised the family's hopes for the new year. She explained each step slowly while Mei cut and glued the paper. The first lantern tore, and Mei felt like giving up. Her grandmother showed her how to make the frame stronger with thin pieces of bamboo. On the night of the festival, Mei's lantern was smaller than the ones in the shops, but her toddler cousin could not stop pointing at it. Mei decided to write down her grandmother's instructions so that the tradition would not be lost.\n\nWhat is the main message of the text?",
+      "options": [
+        "Toddlers should learn to make lanterns.",
+        "Traditions survive when older people pass on their knowledge.",
+        "Festivals should be shorter.",
+        "Shop lanterns are better than home-made ones."
+      ],
+      "correctIndex": 1,
+      "explanation": "The grandmother's teaching keeps the tradition alive."
+    },
+    {
+      "id": "g6-fin-06-07",
+      "prompt": "THE UNIFORM SWAP\nAt the end of every school year, Tariq noticed that many students threw away uniforms that no longer fitted them, even though most were still in good condition. Tariq and two friends asked the head teacher if they could start a uniform swap. Families would bring clean uniforms that their children had grown out of and take ones in the right size without paying. Some parents were worried that the clothes would be dirty or damaged. To solve this, the students checked every item, washed anything that needed it and sewed on missing buttons. They sorted the uniforms by size and labelled the boxes clearly. On the first day, more than two hundred items were exchanged. Parents said they had saved money, and the school produced less waste. The head teacher was so pleased that the swap will now take place every September and January.\n\nWhat problem did Tariq notice?",
+      "options": [
+        "The school had run out of uniforms.",
+        "Students refused to wear uniforms.",
+        "Students threw away uniforms that were still in good condition.",
+        "Uniforms were too expensive in the shops."
+      ],
+      "correctIndex": 2,
+      "explanation": "Many uniforms were thrown away though most were in good condition."
+    },
+    {
+      "id": "g6-fin-06-08",
+      "prompt": "THE UNIFORM SWAP\nAt the end of every school year, Tariq noticed that many students threw away uniforms that no longer fitted them, even though most were still in good condition. Tariq and two friends asked the head teacher if they could start a uniform swap. Families would bring clean uniforms that their children had grown out of and take ones in the right size without paying. Some parents were worried that the clothes would be dirty or damaged. To solve this, the students checked every item, washed anything that needed it and sewed on missing buttons. They sorted the uniforms by size and labelled the boxes clearly. On the first day, more than two hundred items were exchanged. Parents said they had saved money, and the school produced less waste. The head teacher was so pleased that the swap will now take place every September and January.\n\nHow did the uniform swap work?",
+      "options": [
+        "Families sold old uniforms to the school.",
+        "Families exchanged outgrown uniforms for ones that fitted, for free.",
+        "The school bought uniforms for every family.",
+        "Students designed new uniforms."
+      ],
+      "correctIndex": 1,
+      "explanation": "Families took the right size without paying."
+    },
+    {
+      "id": "g6-fin-06-09",
+      "prompt": "THE UNIFORM SWAP\nAt the end of every school year, Tariq noticed that many students threw away uniforms that no longer fitted them, even though most were still in good condition. Tariq and two friends asked the head teacher if they could start a uniform swap. Families would bring clean uniforms that their children had grown out of and take ones in the right size without paying. Some parents were worried that the clothes would be dirty or damaged. To solve this, the students checked every item, washed anything that needed it and sewed on missing buttons. They sorted the uniforms by size and labelled the boxes clearly. On the first day, more than two hundred items were exchanged. Parents said they had saved money, and the school produced less waste. The head teacher was so pleased that the swap will now take place every September and January.\n\nWhy were some parents worried at first?",
+      "options": [
+        "They thought the clothes might be in poor condition.",
+        "They thought the swap would cost too much.",
+        "They had no time to bring clothes.",
+        "They didn't like the uniform's design."
+      ],
+      "correctIndex": 0,
+      "explanation": "They worried the clothes would be dirty or damaged."
+    },
+    {
+      "id": "g6-fin-06-10",
+      "prompt": "THE UNIFORM SWAP\nAt the end of every school year, Tariq noticed that many students threw away uniforms that no longer fitted them, even though most were still in good condition. Tariq and two friends asked the head teacher if they could start a uniform swap. Families would bring clean uniforms that their children had grown out of and take ones in the right size without paying. Some parents were worried that the clothes would be dirty or damaged. To solve this, the students checked every item, washed anything that needed it and sewed on missing buttons. They sorted the uniforms by size and labelled the boxes clearly. On the first day, more than two hundred items were exchanged. Parents said they had saved money, and the school produced less waste. The head teacher was so pleased that the swap will now take place every September and January.\n\nWhat did the students do to the uniforms before the swap?",
+      "options": [
+        "They sold the best ones.",
+        "They threw the oldest ones away.",
+        "They checked, washed and repaired them.",
+        "They painted and decorated them."
+      ],
+      "correctIndex": 2,
+      "explanation": "They checked every item, washed it and sewed on buttons."
+    },
+    {
+      "id": "g6-fin-06-11",
+      "prompt": "THE UNIFORM SWAP\nAt the end of every school year, Tariq noticed that many students threw away uniforms that no longer fitted them, even though most were still in good condition. Tariq and two friends asked the head teacher if they could start a uniform swap. Families would bring clean uniforms that their children had grown out of and take ones in the right size without paying. Some parents were worried that the clothes would be dirty or damaged. To solve this, the students checked every item, washed anything that needed it and sewed on missing buttons. They sorted the uniforms by size and labelled the boxes clearly. On the first day, more than two hundred items were exchanged. Parents said they had saved money, and the school produced less waste. The head teacher was so pleased that the swap will now take place every September and January.\n\nUniforms that children have \"grown out of\" are",
+      "options": [
+        "too old-fashioned.",
+        "too small for them now.",
+        "too expensive.",
+        "brand-new."
+      ],
+      "correctIndex": 1,
+      "explanation": "If you grow out of clothes, they no longer fit because you are bigger."
+    },
+    {
+      "id": "g6-fin-06-12",
+      "prompt": "THE UNIFORM SWAP\nAt the end of every school year, Tariq noticed that many students threw away uniforms that no longer fitted them, even though most were still in good condition. Tariq and two friends asked the head teacher if they could start a uniform swap. Families would bring clean uniforms that their children had grown out of and take ones in the right size without paying. Some parents were worried that the clothes would be dirty or damaged. To solve this, the students checked every item, washed anything that needed it and sewed on missing buttons. They sorted the uniforms by size and labelled the boxes clearly. On the first day, more than two hundred items were exchanged. Parents said they had saved money, and the school produced less waste. The head teacher was so pleased that the swap will now take place every September and January.\n\nWhat is the main idea of the text?",
+      "options": [
+        "Students should run the school.",
+        "Only new clothes are clean.",
+        "School uniforms should be banned.",
+        "Sharing clothes can save money and reduce waste."
+      ],
+      "correctIndex": 3,
+      "explanation": "The swap saved families money and reduced waste."
+    },
+    {
+      "id": "g6-fin-06-13",
+      "prompt": "THE PHARAOH'S NECKLACE\nOn a school trip, Laila's class visited a museum room full of objects from Ancient Egypt. In the middle of the room was a wide gold necklace decorated with blue stones. The guide explained that it had belonged to a pharaoh's daughter. In Ancient Egypt, jewellery was not only for beauty. Gold showed a person's wealth and high status, while poorer people wore jewellery made of shells or painted clay. Some designs were also believed to protect the person wearing them. Laila was surprised to learn that men wore jewellery as well as women. Back at school, the class made their own necklaces from pasta and paint. Each student had to choose a symbol and explain what it represented. Laila chose a small sun because, she said, it symbolised a fresh start every morning.\n\nWho did the gold necklace belong to?",
+      "options": [
+        "The museum guide.",
+        "A pharaoh's daughter.",
+        "Laila's teacher.",
+        "A poor Egyptian family."
+      ],
+      "correctIndex": 1,
+      "explanation": "The guide said it belonged to a pharaoh's daughter."
+    },
+    {
+      "id": "g6-fin-06-14",
+      "prompt": "THE PHARAOH'S NECKLACE\nOn a school trip, Laila's class visited a museum room full of objects from Ancient Egypt. In the middle of the room was a wide gold necklace decorated with blue stones. The guide explained that it had belonged to a pharaoh's daughter. In Ancient Egypt, jewellery was not only for beauty. Gold showed a person's wealth and high status, while poorer people wore jewellery made of shells or painted clay. Some designs were also believed to protect the person wearing them. Laila was surprised to learn that men wore jewellery as well as women. Back at school, the class made their own necklaces from pasta and paint. Each student had to choose a symbol and explain what it represented. Laila chose a small sun because, she said, it symbolised a fresh start every morning.\n\nAccording to the guide, what did gold jewellery show?",
+      "options": [
+        "That the person liked the colour blue.",
+        "That the person was poor.",
+        "That the person was rich and important.",
+        "That the person was a teacher."
+      ],
+      "correctIndex": 2,
+      "explanation": "Gold showed wealth and high status."
+    },
+    {
+      "id": "g6-fin-06-15",
+      "prompt": "THE PHARAOH'S NECKLACE\nOn a school trip, Laila's class visited a museum room full of objects from Ancient Egypt. In the middle of the room was a wide gold necklace decorated with blue stones. The guide explained that it had belonged to a pharaoh's daughter. In Ancient Egypt, jewellery was not only for beauty. Gold showed a person's wealth and high status, while poorer people wore jewellery made of shells or painted clay. Some designs were also believed to protect the person wearing them. Laila was surprised to learn that men wore jewellery as well as women. Back at school, the class made their own necklaces from pasta and paint. Each student had to choose a symbol and explain what it represented. Laila chose a small sun because, she said, it symbolised a fresh start every morning.\n\nWhat did poorer people use for their jewellery?",
+      "options": [
+        "Shells or painted clay.",
+        "Pasta and paint.",
+        "Gold and blue stones.",
+        "Silver and glass."
+      ],
+      "correctIndex": 0,
+      "explanation": "Poorer people wore jewellery made of shells or painted clay."
+    },
+    {
+      "id": "g6-fin-06-16",
+      "prompt": "THE PHARAOH'S NECKLACE\nOn a school trip, Laila's class visited a museum room full of objects from Ancient Egypt. In the middle of the room was a wide gold necklace decorated with blue stones. The guide explained that it had belonged to a pharaoh's daughter. In Ancient Egypt, jewellery was not only for beauty. Gold showed a person's wealth and high status, while poorer people wore jewellery made of shells or painted clay. Some designs were also believed to protect the person wearing them. Laila was surprised to learn that men wore jewellery as well as women. Back at school, the class made their own necklaces from pasta and paint. Each student had to choose a symbol and explain what it represented. Laila chose a small sun because, she said, it symbolised a fresh start every morning.\n\nWhat surprised Laila?",
+      "options": [
+        "The necklace was blue.",
+        "Men wore jewellery too.",
+        "The museum was free.",
+        "Jewellery was only for beauty."
+      ],
+      "correctIndex": 1,
+      "explanation": "She was surprised that men wore jewellery as well as women."
+    },
+    {
+      "id": "g6-fin-06-17",
+      "prompt": "THE PHARAOH'S NECKLACE\nOn a school trip, Laila's class visited a museum room full of objects from Ancient Egypt. In the middle of the room was a wide gold necklace decorated with blue stones. The guide explained that it had belonged to a pharaoh's daughter. In Ancient Egypt, jewellery was not only for beauty. Gold showed a person's wealth and high status, while poorer people wore jewellery made of shells or painted clay. Some designs were also believed to protect the person wearing them. Laila was surprised to learn that men wore jewellery as well as women. Back at school, the class made their own necklaces from pasta and paint. Each student had to choose a symbol and explain what it represented. Laila chose a small sun because, she said, it symbolised a fresh start every morning.\n\nWhy did Laila choose a sun?",
+      "options": [
+        "It was the easiest symbol to paint.",
+        "It was on the pharaoh's necklace.",
+        "The guide told her to choose it.",
+        "It represented a new beginning every day."
+      ],
+      "correctIndex": 3,
+      "explanation": "She said it symbolised a fresh start every morning."
+    },
+    {
+      "id": "g6-fin-06-18",
+      "prompt": "THE PHARAOH'S NECKLACE\nOn a school trip, Laila's class visited a museum room full of objects from Ancient Egypt. In the middle of the room was a wide gold necklace decorated with blue stones. The guide explained that it had belonged to a pharaoh's daughter. In Ancient Egypt, jewellery was not only for beauty. Gold showed a person's wealth and high status, while poorer people wore jewellery made of shells or painted clay. Some designs were also believed to protect the person wearing them. Laila was surprised to learn that men wore jewellery as well as women. Back at school, the class made their own necklaces from pasta and paint. Each student had to choose a symbol and explain what it represented. Laila chose a small sun because, she said, it symbolised a fresh start every morning.\n\nWhat was the main purpose of the classroom activity?",
+      "options": [
+        "To copy the museum necklace exactly.",
+        "To show that symbols can carry meaning.",
+        "To learn how to cook pasta.",
+        "To sell necklaces to parents."
+      ],
+      "correctIndex": 1,
+      "explanation": "Each student chose a symbol and explained its meaning."
+    },
+    {
+      "id": "g6-fin-06-19",
+      "prompt": "A CLEANER RIVER\nThe river near Sami's school used to be full of fish, but in recent years the water had become cloudy and smelly. Sami's science class decided to find out why. Every Monday for two months, they collected water samples and recorded what they saw on the riverbank. They discovered that plastic bags and bottles were collecting near a bridge, and that a small factory sometimes let dirty water flow into the river. The students wrote a polite letter to the factory owner and shared their results. They did not really expect a reply. To their surprise, the owner invited them to visit and promised to fit a new filter. Meanwhile, the class organised a clean-up day with local families and put up signs asking people not to drop litter. Six months later, the water was clearer and some fish had returned.\n\nWhy did the class start the project?",
+      "options": [
+        "They wanted to catch fish.",
+        "They needed water for experiments.",
+        "The river had become dirty.",
+        "The factory asked them to."
+      ],
+      "correctIndex": 2,
+      "explanation": "The water had become cloudy and smelly."
+    },
+    {
+      "id": "g6-fin-06-20",
+      "prompt": "A CLEANER RIVER\nThe river near Sami's school used to be full of fish, but in recent years the water had become cloudy and smelly. Sami's science class decided to find out why. Every Monday for two months, they collected water samples and recorded what they saw on the riverbank. They discovered that plastic bags and bottles were collecting near a bridge, and that a small factory sometimes let dirty water flow into the river. The students wrote a polite letter to the factory owner and shared their results. They did not really expect a reply. To their surprise, the owner invited them to visit and promised to fit a new filter. Meanwhile, the class organised a clean-up day with local families and put up signs asking people not to drop litter. Six months later, the water was clearer and some fish had returned.\n\nHow did the students collect information?",
+      "options": [
+        "They asked the factory for reports.",
+        "They took water samples every week.",
+        "They swam in the river.",
+        "They read old newspapers."
+      ],
+      "correctIndex": 1,
+      "explanation": "They collected samples every Monday for two months."
+    },
+    {
+      "id": "g6-fin-06-21",
+      "prompt": "A CLEANER RIVER\nThe river near Sami's school used to be full of fish, but in recent years the water had become cloudy and smelly. Sami's science class decided to find out why. Every Monday for two months, they collected water samples and recorded what they saw on the riverbank. They discovered that plastic bags and bottles were collecting near a bridge, and that a small factory sometimes let dirty water flow into the river. The students wrote a polite letter to the factory owner and shared their results. They did not really expect a reply. To their surprise, the owner invited them to visit and promised to fit a new filter. Meanwhile, the class organised a clean-up day with local families and put up signs asking people not to drop litter. Six months later, the water was clearer and some fish had returned.\n\nWhat were the two causes of the pollution?",
+      "options": [
+        "Fish and river plants.",
+        "Cars and planes.",
+        "Heavy rain and strong wind.",
+        "Litter and dirty water from a factory."
+      ],
+      "correctIndex": 3,
+      "explanation": "Plastic collected near the bridge and the factory let dirty water in."
+    },
+    {
+      "id": "g6-fin-06-22",
+      "prompt": "A CLEANER RIVER\nThe river near Sami's school used to be full of fish, but in recent years the water had become cloudy and smelly. Sami's science class decided to find out why. Every Monday for two months, they collected water samples and recorded what they saw on the riverbank. They discovered that plastic bags and bottles were collecting near a bridge, and that a small factory sometimes let dirty water flow into the river. The students wrote a polite letter to the factory owner and shared their results. They did not really expect a reply. To their surprise, the owner invited them to visit and promised to fit a new filter. Meanwhile, the class organised a clean-up day with local families and put up signs asking people not to drop litter. Six months later, the water was clearer and some fish had returned.\n\nHow did the students feel after they sent the letter?",
+      "options": [
+        "They thought nobody would answer.",
+        "They were sure the factory would close.",
+        "They wanted to send another letter at once.",
+        "They were angry with their teacher."
+      ],
+      "correctIndex": 0,
+      "explanation": "They did not really expect a reply."
+    },
+    {
+      "id": "g6-fin-06-23",
+      "prompt": "A CLEANER RIVER\nThe river near Sami's school used to be full of fish, but in recent years the water had become cloudy and smelly. Sami's science class decided to find out why. Every Monday for two months, they collected water samples and recorded what they saw on the riverbank. They discovered that plastic bags and bottles were collecting near a bridge, and that a small factory sometimes let dirty water flow into the river. The students wrote a polite letter to the factory owner and shared their results. They did not really expect a reply. To their surprise, the owner invited them to visit and promised to fit a new filter. Meanwhile, the class organised a clean-up day with local families and put up signs asking people not to drop litter. Six months later, the water was clearer and some fish had returned.\n\nWhat did the factory owner promise to do?",
+      "options": [
+        "Pay the students.",
+        "Close the factory.",
+        "Fit a new filter.",
+        "Build a new bridge."
+      ],
+      "correctIndex": 2,
+      "explanation": "The owner promised to fit a new filter."
+    },
+    {
+      "id": "g6-fin-06-24",
+      "prompt": "A CLEANER RIVER\nThe river near Sami's school used to be full of fish, but in recent years the water had become cloudy and smelly. Sami's science class decided to find out why. Every Monday for two months, they collected water samples and recorded what they saw on the riverbank. They discovered that plastic bags and bottles were collecting near a bridge, and that a small factory sometimes let dirty water flow into the river. The students wrote a polite letter to the factory owner and shared their results. They did not really expect a reply. To their surprise, the owner invited them to visit and promised to fit a new filter. Meanwhile, the class organised a clean-up day with local families and put up signs asking people not to drop litter. Six months later, the water was clearer and some fish had returned.\n\nWhat is the main message of the text?",
+      "options": [
+        "Careful research and polite action can help the environment.",
+        "All factories should be closed.",
+        "Fish never return to polluted rivers.",
+        "Students shouldn't write to businesses."
+      ],
+      "correctIndex": 0,
+      "explanation": "Their research and polite letter led to a cleaner river."
+    },
+    {
+      "id": "g6-fin-06-25",
+      "prompt": "TWO NEW YEARS\nAhmad lives in Amman. His older sister, Rana, married a man from Canada and moved there with him, so Ahmad's family is now spread across two continents. Rana's baby son is Ahmad's nephew. Every year, the family celebrates the Hijri New Year, which follows the lunar calendar. Because the Hijri year is based on the moon, its date comes about eleven days earlier each year. This year, Rana's family could not travel, so everyone met on a video call instead. Ahmad's grandfather, the oldest member of the family, shared memories of how the new year was welcomed when he was a boy. Ahmad's nephew, who is now a toddler, waved at the screen and kept trying to grab the phone. Although they were thousands of kilometres apart, everyone agreed that the call had made them feel close.\n\nWho is Ahmad's nephew?",
+      "options": [
+        "His uncle's son.",
+        "His sister's son.",
+        "His grandfather.",
+        "His sister's husband."
+      ],
+      "correctIndex": 1,
+      "explanation": "Rana's baby son is Ahmad's nephew."
+    },
+    {
+      "id": "g6-fin-06-26",
+      "prompt": "TWO NEW YEARS\nAhmad lives in Amman. His older sister, Rana, married a man from Canada and moved there with him, so Ahmad's family is now spread across two continents. Rana's baby son is Ahmad's nephew. Every year, the family celebrates the Hijri New Year, which follows the lunar calendar. Because the Hijri year is based on the moon, its date comes about eleven days earlier each year. This year, Rana's family could not travel, so everyone met on a video call instead. Ahmad's grandfather, the oldest member of the family, shared memories of how the new year was welcomed when he was a boy. Ahmad's nephew, who is now a toddler, waved at the screen and kept trying to grab the phone. Although they were thousands of kilometres apart, everyone agreed that the call had made them feel close.\n\nWhy does the date of the Hijri New Year change?",
+      "options": [
+        "The government changes it.",
+        "It depends on the weather.",
+        "It is always on 1 January.",
+        "It is based on the moon."
+      ],
+      "correctIndex": 3,
+      "explanation": "The Hijri year follows the lunar calendar."
+    },
+    {
+      "id": "g6-fin-06-27",
+      "prompt": "TWO NEW YEARS\nAhmad lives in Amman. His older sister, Rana, married a man from Canada and moved there with him, so Ahmad's family is now spread across two continents. Rana's baby son is Ahmad's nephew. Every year, the family celebrates the Hijri New Year, which follows the lunar calendar. Because the Hijri year is based on the moon, its date comes about eleven days earlier each year. This year, Rana's family could not travel, so everyone met on a video call instead. Ahmad's grandfather, the oldest member of the family, shared memories of how the new year was welcomed when he was a boy. Ahmad's nephew, who is now a toddler, waved at the screen and kept trying to grab the phone. Although they were thousands of kilometres apart, everyone agreed that the call had made them feel close.\n\nWhy did the family use a video call?",
+      "options": [
+        "The grandfather was ill.",
+        "The celebration was cancelled.",
+        "Rana's family could not travel.",
+        "Ahmad had lost his phone."
+      ],
+      "correctIndex": 2,
+      "explanation": "Rana's family couldn't travel this year."
+    },
+    {
+      "id": "g6-fin-06-28",
+      "prompt": "TWO NEW YEARS\nAhmad lives in Amman. His older sister, Rana, married a man from Canada and moved there with him, so Ahmad's family is now spread across two continents. Rana's baby son is Ahmad's nephew. Every year, the family celebrates the Hijri New Year, which follows the lunar calendar. Because the Hijri year is based on the moon, its date comes about eleven days earlier each year. This year, Rana's family could not travel, so everyone met on a video call instead. Ahmad's grandfather, the oldest member of the family, shared memories of how the new year was welcomed when he was a boy. Ahmad's nephew, who is now a toddler, waved at the screen and kept trying to grab the phone. Although they were thousands of kilometres apart, everyone agreed that the call had made them feel close.\n\nWhat did the grandfather share?",
+      "options": [
+        "Photos of Canada.",
+        "Plans for next year.",
+        "A new family recipe.",
+        "Memories of new year celebrations from his childhood."
+      ],
+      "correctIndex": 3,
+      "explanation": "He shared how the new year was welcomed when he was a boy."
+    },
+    {
+      "id": "g6-fin-06-29",
+      "prompt": "TWO NEW YEARS\nAhmad lives in Amman. His older sister, Rana, married a man from Canada and moved there with him, so Ahmad's family is now spread across two continents. Rana's baby son is Ahmad's nephew. Every year, the family celebrates the Hijri New Year, which follows the lunar calendar. Because the Hijri year is based on the moon, its date comes about eleven days earlier each year. This year, Rana's family could not travel, so everyone met on a video call instead. Ahmad's grandfather, the oldest member of the family, shared memories of how the new year was welcomed when he was a boy. Ahmad's nephew, who is now a toddler, waved at the screen and kept trying to grab the phone. Although they were thousands of kilometres apart, everyone agreed that the call had made them feel close.\n\nThe family is \"spread across two continents\". This means they",
+      "options": [
+        "live in very different parts of the world.",
+        "travel every week.",
+        "all live in one small town.",
+        "have two houses in the same city."
+      ],
+      "correctIndex": 0,
+      "explanation": "Ahmad lives in Asia (Jordan) and Rana lives in North America (Canada)."
+    },
+    {
+      "id": "g6-fin-06-30",
+      "prompt": "TWO NEW YEARS\nAhmad lives in Amman. His older sister, Rana, married a man from Canada and moved there with him, so Ahmad's family is now spread across two continents. Rana's baby son is Ahmad's nephew. Every year, the family celebrates the Hijri New Year, which follows the lunar calendar. Because the Hijri year is based on the moon, its date comes about eleven days earlier each year. This year, Rana's family could not travel, so everyone met on a video call instead. Ahmad's grandfather, the oldest member of the family, shared memories of how the new year was welcomed when he was a boy. Ahmad's nephew, who is now a toddler, waved at the screen and kept trying to grab the phone. Although they were thousands of kilometres apart, everyone agreed that the call had made them feel close.\n\nWhat is the main idea of the text?",
+      "options": [
+        "Family traditions can bring people together even when they are far apart.",
+        "The lunar calendar is better than other calendars.",
+        "Families should all live in one country.",
+        "Video calls are bad for toddlers."
+      ],
+      "correctIndex": 0,
+      "explanation": "The call made everyone feel close despite the distance."
+    }
+  ]
+}

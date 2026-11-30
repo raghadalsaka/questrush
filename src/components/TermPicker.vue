@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { currentTerm, terms } from '../services/game'
+import { terms } from '../services/game'
 import { routeHash } from '../utils/route'
 import ClassroomCard from './ClassroomCard.vue'
 
@@ -18,9 +18,7 @@ defineProps<{
     </div>
     <ul class="grid gap-3 sm:grid-cols-2">
       <li v-for="term in terms" :key="term.slug">
-        <ClassroomCard :href="routeHash({ name: routeName, slug: classroomSlug, term: term.slug })" :name="term.title">
-          <span v-if="term.slug === currentTerm.slug" class="text-lg text-ink-soft">Current exam</span>
-        </ClassroomCard>
+        <ClassroomCard :href="routeHash({ name: routeName, slug: classroomSlug, term: term.slug })" :name="term.title" />
       </li>
     </ul>
   </section>

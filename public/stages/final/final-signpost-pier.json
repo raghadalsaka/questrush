@@ -1,0 +1,374 @@
+{
+  "title": "Signpost Pier",
+  "slug": "final-signpost-pier",
+  "order": 5,
+  "description": "Read short notices and messages, then match students to the activity that suits them best.",
+  "unlocked": true,
+  "settings": {
+    "secondsPerQuestion": 60,
+    "defaultQuestionsPerTeam": 5,
+    "allowCrossTeamRepeats": false
+  },
+  "questions": [
+    {
+      "id": "g6-fin-05-01",
+      "prompt": "SWIMMING POOL\nThe pool will close at 4 p.m. on Friday for cleaning. It will open as usual on Saturday morning.\n\nWhat does the notice say?",
+      "options": [
+        "Swimmers must clean the pool on Friday.",
+        "The pool will be closed all weekend.",
+        "The pool will open later than usual on Saturday.",
+        "The pool will close early on Friday."
+      ],
+      "correctIndex": 3,
+      "explanation": "Only Friday is affected; Saturday is as usual."
+    },
+    {
+      "id": "g6-fin-05-02",
+      "prompt": "Hi Dana,\nMy phone battery is low, so I can't call you later. I'll send you the homework answers by email tonight instead.\nRami\n\nWhy did Rami write this message?",
+      "options": [
+        "To cancel doing the homework together.",
+        "To ask Dana to email him the homework.",
+        "To say that he has lost his phone.",
+        "To tell Dana how he will contact her instead."
+      ],
+      "correctIndex": 3,
+      "explanation": "He can't call, so he will email instead."
+    },
+    {
+      "id": "g6-fin-05-03",
+      "prompt": "SCHOOL CAFE\nFrom next week, students must bring their own cup for hot drinks. Paper cups will no longer be given out.\n\nWhat must students do?",
+      "options": [
+        "Buy paper cups from the cafe.",
+        "Return their paper cups next week.",
+        "Bring their own cup for hot drinks.",
+        "Stop buying hot drinks."
+      ],
+      "correctIndex": 2,
+      "explanation": "The cafe will stop giving paper cups, so students need their own cup."
+    },
+    {
+      "id": "g6-fin-05-04",
+      "prompt": "Mum,\nThe art teacher says we need old newspapers for tomorrow's project. Could you leave some by the door so I don't forget them?\nLeen\n\nWhat does Leen want her mum to do?",
+      "options": [
+        "Buy new newspapers for the project.",
+        "Help with the art project tomorrow.",
+        "Put some newspapers where Leen will see them.",
+        "Take the newspapers to school."
+      ],
+      "correctIndex": 2,
+      "explanation": "Leaving them by the door will remind Leen to take them."
+    },
+    {
+      "id": "g6-fin-05-05",
+      "prompt": "BOOK FAIR\nAll books cost 1 JD. The money from the fair will be used to buy new computers for the library.\n\nWhat does the notice say?",
+      "options": [
+        "Money from the book sales will help the library.",
+        "Books are free at the fair.",
+        "Students can borrow books for 1 JD.",
+        "The library is selling its old computers."
+      ],
+      "correctIndex": 0,
+      "explanation": "The money will buy computers for the library."
+    },
+    {
+      "id": "g6-fin-05-06",
+      "prompt": "Omar,\nThe museum trip has moved from Tuesday to Thursday. You still need to bring your permission form by Monday.\nMr Khaled\n\nWhat does Mr Khaled tell Omar?",
+      "options": [
+        "The trip is later, but the form deadline is the same.",
+        "Both the trip and the form deadline have moved.",
+        "The form must now be returned on Thursday.",
+        "The trip is cancelled, so the form isn't needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "Only the trip day changes; the form is still due by Monday."
+    },
+    {
+      "id": "g6-fin-05-07",
+      "prompt": "LOST PROPERTY\nItems left in the sports hall will be kept at Reception for two weeks. After that, they will be given to charity.\n\nWhat happens to items that nobody collects?",
+      "options": [
+        "They are thrown away at once.",
+        "They are sold to students.",
+        "They stay at Reception forever.",
+        "They are given away after two weeks."
+      ],
+      "correctIndex": 3,
+      "explanation": "After two weeks, items go to charity."
+    },
+    {
+      "id": "g6-fin-05-08",
+      "prompt": "Hi Yara,\nThanks for lending me your blue scarf for the party. I've washed it, and I'll give it back to you at school tomorrow.\nNoor\n\nNoor is",
+      "options": [
+        "returning something she borrowed.",
+        "inviting Yara to a party.",
+        "telling Yara that she lost her scarf.",
+        "asking to borrow a scarf."
+      ],
+      "correctIndex": 0,
+      "explanation": "Noor borrowed the scarf and will give it back."
+    },
+    {
+      "id": "g6-fin-05-09",
+      "prompt": "ZOO NOTICE\nPlease do not feed the animals. They follow a special diet prepared by our staff.\n\nWhat does the notice say?",
+      "options": [
+        "Visitors mustn't give the animals food.",
+        "Visitors can buy food for the animals.",
+        "Staff prepare food for visitors.",
+        "Visitors can feed the animals with staff help."
+      ],
+      "correctIndex": 0,
+      "explanation": "Do not feed the animals means visitors mustn't give them food."
+    },
+    {
+      "id": "g6-fin-05-10",
+      "prompt": "Dad,\nPractice finished early because the coach is ill. I'm at Sami's house. Can you pick me up from there instead of from school?\nAdam\n\nWhat does Adam want?",
+      "options": [
+        "To go to practice tomorrow.",
+        "To be collected from a different place.",
+        "To visit the coach.",
+        "To stay at school until late."
+      ],
+      "correctIndex": 1,
+      "explanation": "He asks to be picked up at Sami's house instead of school."
+    },
+    {
+      "id": "g6-fin-05-11",
+      "prompt": "CLASS 6B\nPlease bring a clean, empty plastic bottle on Wednesday. We will use it to build a bird feeder.\n\nWhy do students need a bottle?",
+      "options": [
+        "To sell it at the school fair.",
+        "To send it to a recycling factory.",
+        "To make something for birds.",
+        "To drink water during the lesson."
+      ],
+      "correctIndex": 2,
+      "explanation": "The bottle will become a bird feeder."
+    },
+    {
+      "id": "g6-fin-05-12",
+      "prompt": "COMPETITION\nDesign a poster about saving water. Posters must be A3 size and must be given to Ms Rana before 15 May.\n\nWhat must students do?",
+      "options": [
+        "Give their poster to Ms Rana before the deadline.",
+        "Make a poster of any size.",
+        "Buy A3 paper from Ms Rana.",
+        "Hand in their posters after 15 May."
+      ],
+      "correctIndex": 0,
+      "explanation": "Posters go to Ms Rana before 15 May and must be A3."
+    },
+    {
+      "id": "g6-fin-05-13",
+      "prompt": "Sara,\nI can't come to the cinema on Saturday, but I'm free on Sunday afternoon. Is that OK with you?\nHuda\n\nHuda wants to",
+      "options": [
+        "suggest a different day.",
+        "invite more friends to the cinema.",
+        "cancel the cinema plan completely.",
+        "go to the cinema on Saturday."
+      ],
+      "correctIndex": 0,
+      "explanation": "She can't go on Saturday and suggests Sunday instead."
+    },
+    {
+      "id": "g6-fin-05-14",
+      "prompt": "LIBRARY\nLaptops can be borrowed for use inside the library only. Please return them to the desk before you leave.\n\nWhat does the notice mean?",
+      "options": [
+        "Laptops can't be taken out of the library.",
+        "Laptops must stay on the desk all the time.",
+        "Only teachers can use the laptops.",
+        "Students can take laptops home."
+      ],
+      "correctIndex": 0,
+      "explanation": "Laptops are for use inside the library only."
+    },
+    {
+      "id": "g6-fin-05-15",
+      "prompt": "PARENTS' EVENING\nParents can meet teachers from 4 to 7 p.m. Please book a time online so you don't have to wait.\n\nWhy should parents book online?",
+      "options": [
+        "To change the time of the event.",
+        "To meet every teacher.",
+        "To pay for the event.",
+        "So they don't have to wait."
+      ],
+      "correctIndex": 3,
+      "explanation": "Booking a time means parents won't need to wait."
+    },
+    {
+      "id": "g6-fin-05-16",
+      "prompt": "Read the activities.\n- Kitchen Around the World – cook and taste dishes eaten at festivals in different countries\n- Fix and Wear – repair torn clothes, sew on buttons and change zips\n- Park Rangers – plant trees and clean up the riverbank near school\n- Time Travellers – visit a museum to learn how ancient people built homes and dressed\n- Film Club – make short videos about school life using tablets\n- Fashion Show – design and model new outfits made from shop-bought fabric\n\nHuda has a pair of jeans with a hole in them. She wants to make them wearable again instead of buying new ones.\nWhich activity is the best match?",
+      "options": [
+        "Time Travellers – visit a museum to learn how ancient people built homes and dressed",
+        "Park Rangers – plant trees and clean up the riverbank near school",
+        "Fix and Wear – repair torn clothes, sew on buttons and change zips",
+        "Fashion Show – design and model new outfits made from shop-bought fabric"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fix and Wear matches what the student wants: repair torn clothes, sew on buttons and change zips."
+    },
+    {
+      "id": "g6-fin-05-17",
+      "prompt": "Read the activities.\n- Kitchen Around the World – cook and taste dishes eaten at festivals in different countries\n- Fix and Wear – repair torn clothes, sew on buttons and change zips\n- Park Rangers – plant trees and clean up the riverbank near school\n- Time Travellers – visit a museum to learn how ancient people built homes and dressed\n- Film Club – make short videos about school life using tablets\n- Fashion Show – design and model new outfits made from shop-bought fabric\n\nZiad loves being outdoors and wants to make the area around his school better for nature.\nWhich activity is the best match?",
+      "options": [
+        "Fix and Wear – repair torn clothes, sew on buttons and change zips",
+        "Park Rangers – plant trees and clean up the riverbank near school",
+        "Time Travellers – visit a museum to learn how ancient people built homes and dressed",
+        "Film Club – make short videos about school life using tablets"
+      ],
+      "correctIndex": 1,
+      "explanation": "Park Rangers matches what the student wants: plant trees and clean up the riverbank near school."
+    },
+    {
+      "id": "g6-fin-05-18",
+      "prompt": "Read the activities.\n- Kitchen Around the World – cook and taste dishes eaten at festivals in different countries\n- Fix and Wear – repair torn clothes, sew on buttons and change zips\n- Park Rangers – plant trees and clean up the riverbank near school\n- Time Travellers – visit a museum to learn how ancient people built homes and dressed\n- Film Club – make short videos about school life using tablets\n- Fashion Show – design and model new outfits made from shop-bought fabric\n\nMaya is curious about how people lived and what they wore thousands of years ago.\nWhich activity is the best match?",
+      "options": [
+        "Film Club – make short videos about school life using tablets",
+        "Time Travellers – visit a museum to learn how ancient people built homes and dressed",
+        "Fashion Show – design and model new outfits made from shop-bought fabric",
+        "Kitchen Around the World – cook and taste dishes eaten at festivals in different countries"
+      ],
+      "correctIndex": 1,
+      "explanation": "Time Travellers matches what the student wants: visit a museum to learn how ancient people built homes and dressed."
+    },
+    {
+      "id": "g6-fin-05-19",
+      "prompt": "Read the activities.\n- Kitchen Around the World – cook and taste dishes eaten at festivals in different countries\n- Fix and Wear – repair torn clothes, sew on buttons and change zips\n- Park Rangers – plant trees and clean up the riverbank near school\n- Time Travellers – visit a museum to learn how ancient people built homes and dressed\n- Film Club – make short videos about school life using tablets\n- Fashion Show – design and model new outfits made from shop-bought fabric\n\nFaris enjoys technology and wants to tell a story with a camera.\nWhich activity is the best match?",
+      "options": [
+        "Kitchen Around the World – cook and taste dishes eaten at festivals in different countries",
+        "Time Travellers – visit a museum to learn how ancient people built homes and dressed",
+        "Fix and Wear – repair torn clothes, sew on buttons and change zips",
+        "Film Club – make short videos about school life using tablets"
+      ],
+      "correctIndex": 3,
+      "explanation": "Film Club matches what the student wants: make short videos about school life using tablets."
+    },
+    {
+      "id": "g6-fin-05-20",
+      "prompt": "Read the activities.\n- Kitchen Around the World – cook and taste dishes eaten at festivals in different countries\n- Fix and Wear – repair torn clothes, sew on buttons and change zips\n- Park Rangers – plant trees and clean up the riverbank near school\n- Time Travellers – visit a museum to learn how ancient people built homes and dressed\n- Film Club – make short videos about school life using tablets\n- Fashion Show – design and model new outfits made from shop-bought fabric\n\nRana wants to discover the special meals families prepare for celebrations in other countries.\nWhich activity is the best match?",
+      "options": [
+        "Fashion Show – design and model new outfits made from shop-bought fabric",
+        "Park Rangers – plant trees and clean up the riverbank near school",
+        "Time Travellers – visit a museum to learn how ancient people built homes and dressed",
+        "Kitchen Around the World – cook and taste dishes eaten at festivals in different countries"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kitchen Around the World matches what the student wants: cook and taste dishes eaten at festivals in different countries."
+    },
+    {
+      "id": "g6-fin-05-21",
+      "prompt": "Read the activities.\n- Story Circle – listen to elderly residents talk about the town's past and write their stories down\n- Recycled Art – make sculptures from old bottles, cans and cardboard\n- Language Cafe – practise speaking French and Spanish with native speakers\n- Code a Game – build a simple computer game that teaches players to save energy\n- Lantern Workshop – learn the history of lanterns in Asian festivals and make your own\n- Nature Photography – take photos of birds and plants in the park\n\nKareem wants to use computers to teach others how to protect the planet.\nWhich activity is the best match?",
+      "options": [
+        "Code a Game – build a simple computer game that teaches players to save energy",
+        "Nature Photography – take photos of birds and plants in the park",
+        "Recycled Art – make sculptures from old bottles, cans and cardboard",
+        "Language Cafe – practise speaking French and Spanish with native speakers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Code a Game matches what the student wants: build a simple computer game that teaches players to save energy."
+    },
+    {
+      "id": "g6-fin-05-22",
+      "prompt": "Read the activities.\n- Story Circle – listen to elderly residents talk about the town's past and write their stories down\n- Recycled Art – make sculptures from old bottles, cans and cardboard\n- Language Cafe – practise speaking French and Spanish with native speakers\n- Code a Game – build a simple computer game that teaches players to save energy\n- Lantern Workshop – learn the history of lanterns in Asian festivals and make your own\n- Nature Photography – take photos of birds and plants in the park\n\nLara enjoys art, but she doesn't want to buy materials. She prefers using things people throw away.\nWhich activity is the best match?",
+      "options": [
+        "Story Circle – listen to elderly residents talk about the town's past and write their stories down",
+        "Recycled Art – make sculptures from old bottles, cans and cardboard",
+        "Nature Photography – take photos of birds and plants in the park",
+        "Lantern Workshop – learn the history of lanterns in Asian festivals and make your own"
+      ],
+      "correctIndex": 1,
+      "explanation": "Recycled Art matches what the student wants: make sculptures from old bottles, cans and cardboard."
+    },
+    {
+      "id": "g6-fin-05-23",
+      "prompt": "Read the activities.\n- Story Circle – listen to elderly residents talk about the town's past and write their stories down\n- Recycled Art – make sculptures from old bottles, cans and cardboard\n- Language Cafe – practise speaking French and Spanish with native speakers\n- Code a Game – build a simple computer game that teaches players to save energy\n- Lantern Workshop – learn the history of lanterns in Asian festivals and make your own\n- Nature Photography – take photos of birds and plants in the park\n\nYousef wants to learn the traditions behind a festival and make something to carry at night.\nWhich activity is the best match?",
+      "options": [
+        "Recycled Art – make sculptures from old bottles, cans and cardboard",
+        "Lantern Workshop – learn the history of lanterns in Asian festivals and make your own",
+        "Code a Game – build a simple computer game that teaches players to save energy",
+        "Story Circle – listen to elderly residents talk about the town's past and write their stories down"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lantern Workshop matches what the student wants: learn the history of lanterns in Asian festivals and make your own."
+    },
+    {
+      "id": "g6-fin-05-24",
+      "prompt": "Read the activities.\n- Story Circle – listen to elderly residents talk about the town's past and write their stories down\n- Recycled Art – make sculptures from old bottles, cans and cardboard\n- Language Cafe – practise speaking French and Spanish with native speakers\n- Code a Game – build a simple computer game that teaches players to save energy\n- Lantern Workshop – learn the history of lanterns in Asian festivals and make your own\n- Nature Photography – take photos of birds and plants in the park\n\nDina is interested in her town's history and enjoys talking to older people.\nWhich activity is the best match?",
+      "options": [
+        "Nature Photography – take photos of birds and plants in the park",
+        "Language Cafe – practise speaking French and Spanish with native speakers",
+        "Lantern Workshop – learn the history of lanterns in Asian festivals and make your own",
+        "Story Circle – listen to elderly residents talk about the town's past and write their stories down"
+      ],
+      "correctIndex": 3,
+      "explanation": "Story Circle matches what the student wants: listen to elderly residents talk about the town's past and write their stories down."
+    },
+    {
+      "id": "g6-fin-05-25",
+      "prompt": "Read the activities.\n- Story Circle – listen to elderly residents talk about the town's past and write their stories down\n- Recycled Art – make sculptures from old bottles, cans and cardboard\n- Language Cafe – practise speaking French and Spanish with native speakers\n- Code a Game – build a simple computer game that teaches players to save energy\n- Lantern Workshop – learn the history of lanterns in Asian festivals and make your own\n- Nature Photography – take photos of birds and plants in the park\n\nTariq wants to become more confident when speaking other languages.\nWhich activity is the best match?",
+      "options": [
+        "Story Circle – listen to elderly residents talk about the town's past and write their stories down",
+        "Code a Game – build a simple computer game that teaches players to save energy",
+        "Language Cafe – practise speaking French and Spanish with native speakers",
+        "Recycled Art – make sculptures from old bottles, cans and cardboard"
+      ],
+      "correctIndex": 2,
+      "explanation": "Language Cafe matches what the student wants: practise speaking French and Spanish with native speakers."
+    },
+    {
+      "id": "g6-fin-05-26",
+      "prompt": "Read the activities.\n- Green Market – sell vegetables grown in the school garden\n- Climate Detectives – record the weather every day and compare it with past years\n- Second-hand Shop – collect used clothes, clean them and sell them cheaply\n- Ancient Jewellery – learn what rings and necklaces meant in Ancient Egypt and make copies\n- Beach Rescue – remove plastic from the beach and protect turtle nests\n- Festival Dance – learn traditional dances for the spring celebration\n\nNour is worried about plastic in the sea and wants to protect sea animals.\nWhich activity is the best match?",
+      "options": [
+        "Green Market – sell vegetables grown in the school garden",
+        "Beach Rescue – remove plastic from the beach and protect turtle nests",
+        "Climate Detectives – record the weather every day and compare it with past years",
+        "Second-hand Shop – collect used clothes, clean them and sell them cheaply"
+      ],
+      "correctIndex": 1,
+      "explanation": "Beach Rescue matches what the student wants: remove plastic from the beach and protect turtle nests."
+    },
+    {
+      "id": "g6-fin-05-27",
+      "prompt": "Read the activities.\n- Green Market – sell vegetables grown in the school garden\n- Climate Detectives – record the weather every day and compare it with past years\n- Second-hand Shop – collect used clothes, clean them and sell them cheaply\n- Ancient Jewellery – learn what rings and necklaces meant in Ancient Egypt and make copies\n- Beach Rescue – remove plastic from the beach and protect turtle nests\n- Festival Dance – learn traditional dances for the spring celebration\n\nSamer wants to find out how the weather in his area has changed over time.\nWhich activity is the best match?",
+      "options": [
+        "Festival Dance – learn traditional dances for the spring celebration",
+        "Green Market – sell vegetables grown in the school garden",
+        "Climate Detectives – record the weather every day and compare it with past years",
+        "Beach Rescue – remove plastic from the beach and protect turtle nests"
+      ],
+      "correctIndex": 2,
+      "explanation": "Climate Detectives matches what the student wants: record the weather every day and compare it with past years."
+    },
+    {
+      "id": "g6-fin-05-28",
+      "prompt": "Read the activities.\n- Green Market – sell vegetables grown in the school garden\n- Climate Detectives – record the weather every day and compare it with past years\n- Second-hand Shop – collect used clothes, clean them and sell them cheaply\n- Ancient Jewellery – learn what rings and necklaces meant in Ancient Egypt and make copies\n- Beach Rescue – remove plastic from the beach and protect turtle nests\n- Festival Dance – learn traditional dances for the spring celebration\n\nAya wants to give old clothes a second life and help families save money.\nWhich activity is the best match?",
+      "options": [
+        "Beach Rescue – remove plastic from the beach and protect turtle nests",
+        "Second-hand Shop – collect used clothes, clean them and sell them cheaply",
+        "Ancient Jewellery – learn what rings and necklaces meant in Ancient Egypt and make copies",
+        "Green Market – sell vegetables grown in the school garden"
+      ],
+      "correctIndex": 1,
+      "explanation": "Second-hand Shop matches what the student wants: collect used clothes, clean them and sell them cheaply."
+    },
+    {
+      "id": "g6-fin-05-29",
+      "prompt": "Read the activities.\n- Green Market – sell vegetables grown in the school garden\n- Climate Detectives – record the weather every day and compare it with past years\n- Second-hand Shop – collect used clothes, clean them and sell them cheaply\n- Ancient Jewellery – learn what rings and necklaces meant in Ancient Egypt and make copies\n- Beach Rescue – remove plastic from the beach and protect turtle nests\n- Festival Dance – learn traditional dances for the spring celebration\n\nBilal wants to learn how people in the past showed that they were rich or important.\nWhich activity is the best match?",
+      "options": [
+        "Climate Detectives – record the weather every day and compare it with past years",
+        "Ancient Jewellery – learn what rings and necklaces meant in Ancient Egypt and make copies",
+        "Second-hand Shop – collect used clothes, clean them and sell them cheaply",
+        "Festival Dance – learn traditional dances for the spring celebration"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ancient Jewellery matches what the student wants: learn what rings and necklaces meant in Ancient Egypt and make copies."
+    },
+    {
+      "id": "g6-fin-05-30",
+      "prompt": "Read the activities.\n- Green Market – sell vegetables grown in the school garden\n- Climate Detectives – record the weather every day and compare it with past years\n- Second-hand Shop – collect used clothes, clean them and sell them cheaply\n- Ancient Jewellery – learn what rings and necklaces meant in Ancient Egypt and make copies\n- Beach Rescue – remove plastic from the beach and protect turtle nests\n- Festival Dance – learn traditional dances for the spring celebration\n\nJana loves moving to music and wants to perform at a traditional celebration.\nWhich activity is the best match?",
+      "options": [
+        "Ancient Jewellery – learn what rings and necklaces meant in Ancient Egypt and make copies",
+        "Climate Detectives – record the weather every day and compare it with past years",
+        "Festival Dance – learn traditional dances for the spring celebration",
+        "Green Market – sell vegetables grown in the school garden"
+      ],
+      "correctIndex": 2,
+      "explanation": "Festival Dance matches what the student wants: learn traditional dances for the spring celebration."
+    }
+  ]
+}

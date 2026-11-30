@@ -1,0 +1,374 @@
+{
+  "title": "Recycling Reef",
+  "slug": "final-recycling-reef",
+  "order": 2,
+  "description": "Final vocabulary: clothes, phrasal verbs for clothes and the environment. Tell reuse, recycle and reduce apart.",
+  "unlocked": true,
+  "settings": {
+    "secondsPerQuestion": 60,
+    "defaultQuestionsPerTeam": 5,
+    "allowCrossTeamRepeats": false
+  },
+  "questions": [
+    {
+      "id": "g6-fin-02-01",
+      "prompt": "Before buying new trainers, it is a good idea to ____ to check the size.",
+      "options": [
+        "try them on",
+        "put them away",
+        "take them off",
+        "throw them away"
+      ],
+      "correctIndex": 0,
+      "explanation": "To try on clothes or shoes is to wear them to check the fit."
+    },
+    {
+      "id": "g6-fin-02-02",
+      "prompt": "When you come into the house, please ____ your muddy boots by the door.",
+      "options": [
+        "put away",
+        "put on",
+        "try on",
+        "take off"
+      ],
+      "correctIndex": 3,
+      "explanation": "To take off is to remove clothes or shoes."
+    },
+    {
+      "id": "g6-fin-02-03",
+      "prompt": "It's very cold outside. ____ your coat before you go out.",
+      "options": [
+        "Take off",
+        "Put away",
+        "Put on",
+        "Throw away"
+      ],
+      "correctIndex": 2,
+      "explanation": "To put on is to start wearing clothes."
+    },
+    {
+      "id": "g6-fin-02-04",
+      "prompt": "When the washing is dry, I fold my clothes and ____ them ____ in the drawers.",
+      "options": [
+        "try / on",
+        "put / on",
+        "take / off",
+        "put / away"
+      ],
+      "correctIndex": 3,
+      "explanation": "To put away is to put things back in their place."
+    },
+    {
+      "id": "g6-fin-02-05",
+      "prompt": "This shirt has a button at the end of each ____.",
+      "options": [
+        "sleeve",
+        "hood",
+        "lace",
+        "collar"
+      ],
+      "correctIndex": 0,
+      "explanation": "The sleeve is the part of a shirt that covers your arm."
+    },
+    {
+      "id": "g6-fin-02-06",
+      "prompt": "My jacket has a ____ that I can pull over my head when it rains.",
+      "options": [
+        "button",
+        "hood",
+        "collar",
+        "sleeve"
+      ],
+      "correctIndex": 1,
+      "explanation": "A hood covers your head and is attached to a coat or jacket."
+    },
+    {
+      "id": "g6-fin-02-07",
+      "prompt": "One of my shoe ____ came undone, and I nearly fell over.",
+      "options": [
+        "laces",
+        "hoods",
+        "sleeves",
+        "collars"
+      ],
+      "correctIndex": 0,
+      "explanation": "Laces are the strings you tie to fasten shoes."
+    },
+    {
+      "id": "g6-fin-02-08",
+      "prompt": "For PE, we wear T-shirts and loose ____.",
+      "options": [
+        "jewellery",
+        "laces",
+        "tracksuit bottoms",
+        "collars"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tracksuit bottoms are loose, comfortable sports trousers."
+    },
+    {
+      "id": "g6-fin-02-09",
+      "prompt": "The ____ of this shirt is too tight around my neck.",
+      "options": [
+        "sleeve",
+        "collar",
+        "lace",
+        "hood"
+      ],
+      "correctIndex": 1,
+      "explanation": "The collar is the part of a shirt that goes around your neck."
+    },
+    {
+      "id": "g6-fin-02-10",
+      "prompt": "I lost a ____ from my coat, so I can't close it properly.",
+      "options": [
+        "sleeve",
+        "button",
+        "collar",
+        "hood"
+      ],
+      "correctIndex": 1,
+      "explanation": "Buttons are used to fasten coats and shirts."
+    },
+    {
+      "id": "g6-fin-02-11",
+      "prompt": "Old newspapers are taken to a factory and turned into new paper. This is called ____.",
+      "options": [
+        "reusing",
+        "polluting",
+        "recycling",
+        "wasting"
+      ],
+      "correctIndex": 2,
+      "explanation": "Recycling means processing used materials to make new products."
+    },
+    {
+      "id": "g6-fin-02-12",
+      "prompt": "Washing a yoghurt pot and using it again as a plant pot is an example of ____.",
+      "options": [
+        "wasting",
+        "recycling",
+        "reusing",
+        "polluting"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reusing means using something again without processing it in a factory."
+    },
+    {
+      "id": "g6-fin-02-13",
+      "prompt": "We can ____ the amount of plastic we use by carrying our own water bottle.",
+      "options": [
+        "increase",
+        "reduce",
+        "decorate",
+        "waste"
+      ],
+      "correctIndex": 1,
+      "explanation": "To reduce is to make an amount smaller."
+    },
+    {
+      "id": "g6-fin-02-14",
+      "prompt": "Leaving the lights on in an empty room is a ____ of electricity.",
+      "options": [
+        "climate",
+        "waste",
+        "habitat",
+        "gesture"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using something when it isn't needed is a waste."
+    },
+    {
+      "id": "g6-fin-02-15",
+      "prompt": "Oil from damaged ships can kill fish and seabirds and cause water ____.",
+      "options": [
+        "pollution",
+        "wisdom",
+        "decoration",
+        "climate"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pollution is damage caused by harmful substances."
+    },
+    {
+      "id": "g6-fin-02-16",
+      "prompt": "The ____ in the north of the country is cold and wet for most of the year.",
+      "options": [
+        "climate",
+        "habitat",
+        "pollution",
+        "status"
+      ],
+      "correctIndex": 0,
+      "explanation": "Climate is the usual weather of a place over a long time."
+    },
+    {
+      "id": "g6-fin-02-17",
+      "prompt": "Cars, planes and power stations produce carbon ____ that make the planet warmer.",
+      "options": [
+        "emissions",
+        "habitats",
+        "traditions",
+        "lanterns"
+      ],
+      "correctIndex": 0,
+      "explanation": "Carbon emissions are gases such as carbon dioxide released by burning fuel."
+    },
+    {
+      "id": "g6-fin-02-18",
+      "prompt": "The Arctic ice is the natural ____ of the polar bear.",
+      "options": [
+        "climate",
+        "continent",
+        "pollution",
+        "habitat"
+      ],
+      "correctIndex": 3,
+      "explanation": "A habitat is the natural home of an animal or plant."
+    },
+    {
+      "id": "g6-fin-02-19",
+      "prompt": "____ is a plant that grows in the sea and is eaten in some countries.",
+      "options": [
+        "Cotton",
+        "Leather",
+        "Seaweed",
+        "Wool"
+      ],
+      "correctIndex": 2,
+      "explanation": "Seaweed grows in the sea; cotton grows on land."
+    },
+    {
+      "id": "g6-fin-02-20",
+      "prompt": "Many T-shirts are made from ____, a plant grown by farmers in hot countries.",
+      "options": [
+        "cotton",
+        "seaweed",
+        "wool",
+        "plastic"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cotton is a plant; wool comes from sheep."
+    },
+    {
+      "id": "g6-fin-02-21",
+      "prompt": "Buying second-hand clothes ____ waste, because fewer new clothes need to be made.",
+      "options": [
+        "decorates",
+        "reduces",
+        "increases",
+        "symbolises"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fewer new clothes means less waste, so it reduces waste."
+    },
+    {
+      "id": "g6-fin-02-22",
+      "prompt": "These colourful bags were made from ____ plastic bottles.",
+      "options": [
+        "lunar",
+        "polluted",
+        "elderly",
+        "recycled"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bottles that are processed into new products are recycled."
+    },
+    {
+      "id": "g6-fin-02-23",
+      "prompt": "Please don't ____ food. Put anything you don't eat in the fridge for later.",
+      "options": [
+        "share",
+        "save",
+        "waste",
+        "reuse"
+      ],
+      "correctIndex": 2,
+      "explanation": "To waste food is to throw away food that could be eaten."
+    },
+    {
+      "id": "g6-fin-02-24",
+      "prompt": "This dress is made from a soft, light ____ called silk.",
+      "options": [
+        "jewellery",
+        "fabric",
+        "seaweed",
+        "climate"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fabric is the material that clothes are made from."
+    },
+    {
+      "id": "g6-fin-02-25",
+      "prompt": "My winter pyjamas have long ____ to keep my arms warm.",
+      "options": [
+        "sleeves",
+        "laces",
+        "hoods",
+        "collars"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sleeves cover your arms."
+    },
+    {
+      "id": "g6-fin-02-26",
+      "prompt": "After the race, I felt hot, so I ____ my tracksuit top.",
+      "options": [
+        "put on",
+        "dressed up",
+        "tried on",
+        "took off"
+      ],
+      "correctIndex": 3,
+      "explanation": "To take off clothes is to remove them."
+    },
+    {
+      "id": "g6-fin-02-27",
+      "prompt": "THE SWAP SHOP\nOur class held a swap shop. Instead of throwing old clothes away, students brought clothes they no longer wore and ____ them for something they liked.\n\nWhich word best completes the gap?",
+      "options": [
+        "polluted",
+        "recycled",
+        "wasted",
+        "exchanged"
+      ],
+      "correctIndex": 3,
+      "explanation": "To exchange something is to give it and get something else back."
+    },
+    {
+      "id": "g6-fin-02-28",
+      "prompt": "THE SWAP SHOP\nClothes that nobody chose were sent to a factory, where they were processed and ____ into new fabric.\n\nWhich word best completes the gap?",
+      "options": [
+        "reduced",
+        "wasted",
+        "reused",
+        "recycled"
+      ],
+      "correctIndex": 3,
+      "explanation": "Processing old clothes into new fabric is recycling, not reusing."
+    },
+    {
+      "id": "g6-fin-02-29",
+      "prompt": "Planting trees can help in the fight against ____ change.",
+      "options": [
+        "emission",
+        "climate",
+        "habitat",
+        "pollution"
+      ],
+      "correctIndex": 1,
+      "explanation": "Climate change is the long-term change in the Earth's weather."
+    },
+    {
+      "id": "g6-fin-02-30",
+      "prompt": "The children cleaned the park and sorted the plastic, glass and paper into different bins for ____.",
+      "options": [
+        "wasting",
+        "polluting",
+        "recycling",
+        "decorating"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sorting materials into bins helps recycling."
+    }
+  ]
+}

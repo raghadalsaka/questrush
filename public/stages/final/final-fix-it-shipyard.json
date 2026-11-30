@@ -1,0 +1,374 @@
+{
+  "title": "Fix-It Shipyard",
+  "slug": "final-fix-it-shipyard",
+  "order": 3,
+  "description": "Find and fix one mistake: prepositions of time, -ed/-ing adjectives, who/which/whose, the passive, must and the present perfect.",
+  "unlocked": true,
+  "settings": {
+    "secondsPerQuestion": 60,
+    "defaultQuestionsPerTeam": 5,
+    "allowCrossTeamRepeats": false
+  },
+  "questions": [
+    {
+      "id": "g6-fin-03-01",
+      "prompt": "Find the mistake:\n\"The concert starts on 7 o'clock.\"\nWhich correction is right?",
+      "options": [
+        "\"on\" should be \"in\"",
+        "\"on\" should be \"at\"",
+        "\"starts\" should be \"started\"",
+        "\"concert\" should be \"concerts\""
+      ],
+      "correctIndex": 1,
+      "explanation": "Use at with clock times: at 7 o'clock."
+    },
+    {
+      "id": "g6-fin-03-02",
+      "prompt": "Find the mistake:\n\"Our class trip to the zoo is in Thursday.\"\nWhich correction is right?",
+      "options": [
+        "\"trip\" should be \"trips\"",
+        "\"in\" should be \"at\"",
+        "\"in\" should be \"on\"",
+        "\"is\" should be \"are\""
+      ],
+      "correctIndex": 2,
+      "explanation": "Use on with days: on Thursday."
+    },
+    {
+      "id": "g6-fin-03-03",
+      "prompt": "Find the mistake:\n\"My birthday is at July.\"\nWhich correction is right?",
+      "options": [
+        "\"My\" should be \"Mine\"",
+        "\"at\" should be \"in\"",
+        "\"is\" should be \"was\"",
+        "\"at\" should be \"on\""
+      ],
+      "correctIndex": 1,
+      "explanation": "Use in with months: in July."
+    },
+    {
+      "id": "g6-fin-03-04",
+      "prompt": "Find the mistake:\n\"The festival takes place at spring every year.\"\nWhich correction is right?",
+      "options": [
+        "\"every\" should be \"all\"",
+        "\"at\" should be \"in\"",
+        "\"at\" should be \"on\"",
+        "\"takes\" should be \"take\""
+      ],
+      "correctIndex": 1,
+      "explanation": "Use in with seasons: in spring."
+    },
+    {
+      "id": "g6-fin-03-05",
+      "prompt": "Find the mistake:\n\"The football match was so excited that everyone stood up and cheered.\"\nWhich correction is right?",
+      "options": [
+        "\"stood\" should be \"stand\"",
+        "\"cheered\" should be \"cheering\"",
+        "\"excited\" should be \"exciting\"",
+        "\"so\" should be \"such\""
+      ],
+      "correctIndex": 2,
+      "explanation": "Use -ing for the thing that causes the feeling: an exciting match."
+    },
+    {
+      "id": "g6-fin-03-06",
+      "prompt": "Find the mistake:\n\"I was very interesting in the history talk at the museum.\"\nWhich correction is right?",
+      "options": [
+        "\"was\" should be \"were\"",
+        "\"in\" should be \"on\"",
+        "\"very\" should be \"such\"",
+        "\"interesting\" should be \"interested\""
+      ],
+      "correctIndex": 3,
+      "explanation": "Use -ed for how a person feels: I was interested."
+    },
+    {
+      "id": "g6-fin-03-07",
+      "prompt": "Find the mistake:\n\"It was such a bored lesson that I nearly fell asleep.\"\nWhich correction is right?",
+      "options": [
+        "\"nearly\" should be \"near\"",
+        "\"bored\" should be \"boring\"",
+        "\"fell\" should be \"fall\"",
+        "\"such\" should be \"so\""
+      ],
+      "correctIndex": 1,
+      "explanation": "The lesson causes the feeling, so it is boring."
+    },
+    {
+      "id": "g6-fin-03-08",
+      "prompt": "Find the mistake:\n\"After the long journey, we all felt very tiring.\"\nWhich correction is right?",
+      "options": [
+        "\"felt\" should be \"feel\"",
+        "\"all\" should be \"every\"",
+        "\"tiring\" should be \"tired\"",
+        "\"long\" should be \"longer\""
+      ],
+      "correctIndex": 2,
+      "explanation": "People feel tired; a journey is tiring."
+    },
+    {
+      "id": "g6-fin-03-09",
+      "prompt": "Find the mistake:\n\"Our football coach, that played for the national team, is very strict.\"\nWhich correction is right?",
+      "options": [
+        "\"played\" should be \"plays\"",
+        "\"is\" should be \"was\"",
+        "\"that\" should be \"which\"",
+        "\"that\" should be \"who\""
+      ],
+      "correctIndex": 3,
+      "explanation": "Non-defining clauses about people use who, never that."
+    },
+    {
+      "id": "g6-fin-03-10",
+      "prompt": "Find the mistake:\n\"The old castle, who was built in 1500, is now a museum.\"\nWhich correction is right?",
+      "options": [
+        "\"who\" should be \"whose\"",
+        "\"is\" should be \"was\"",
+        "\"who\" should be \"which\"",
+        "\"was\" should be \"were\""
+      ],
+      "correctIndex": 2,
+      "explanation": "Use which for things in a non-defining clause."
+    },
+    {
+      "id": "g6-fin-03-11",
+      "prompt": "Find the mistake:\n\"Mr Saleh, which car is red, lives next door.\"\nWhich correction is right?",
+      "options": [
+        "\"which\" should be \"who\"",
+        "\"lives\" should be \"live\"",
+        "\"which\" should be \"whose\"",
+        "\"is\" should be \"was\""
+      ],
+      "correctIndex": 2,
+      "explanation": "Use whose to show possession: whose car."
+    },
+    {
+      "id": "g6-fin-03-12",
+      "prompt": "Find the mistake:\n\"Dubai, who is in the UAE, has many tall buildings.\"\nWhich correction is right?",
+      "options": [
+        "\"who\" should be \"whose\"",
+        "\"is\" should be \"are\"",
+        "\"has\" should be \"have\"",
+        "\"who\" should be \"which\""
+      ],
+      "correctIndex": 3,
+      "explanation": "A city is a thing, so use which."
+    },
+    {
+      "id": "g6-fin-03-13",
+      "prompt": "Find the mistake:\n\"My grandmother, whose lives in Irbid, bakes delicious bread.\"\nWhich correction is right?",
+      "options": [
+        "\"whose\" should be \"who\"",
+        "\"bakes\" should be \"bake\"",
+        "\"lives\" should be \"live\"",
+        "\"whose\" should be \"which\""
+      ],
+      "correctIndex": 0,
+      "explanation": "Use who as the subject of the clause; whose needs a noun after it."
+    },
+    {
+      "id": "g6-fin-03-14",
+      "prompt": "Find the mistake:\n\"These lanterns are make by hand in small villages.\"\nWhich correction is right?",
+      "options": [
+        "\"make\" should be \"made\"",
+        "\"by\" should be \"with\"",
+        "\"are\" should be \"is\"",
+        "\"lanterns\" should be \"lantern\""
+      ],
+      "correctIndex": 0,
+      "explanation": "The passive needs the past participle: are made."
+    },
+    {
+      "id": "g6-fin-03-15",
+      "prompt": "Find the mistake:\n\"The museum was visit by thousands of tourists last year.\"\nWhich correction is right?",
+      "options": [
+        "\"was\" should be \"is\"",
+        "\"visit\" should be \"visited\"",
+        "\"by\" should be \"from\"",
+        "\"tourists\" should be \"tourist\""
+      ],
+      "correctIndex": 1,
+      "explanation": "Passive: was + past participle (visited)."
+    },
+    {
+      "id": "g6-fin-03-16",
+      "prompt": "Find the mistake:\n\"Plastic bottles should be recycle.\"\nWhich correction is right?",
+      "options": [
+        "\"should\" should be \"must\"",
+        "\"bottles\" should be \"bottle\"",
+        "\"recycle\" should be \"recycled\"",
+        "\"be\" should be \"being\""
+      ],
+      "correctIndex": 2,
+      "explanation": "Modal passive: should be + past participle."
+    },
+    {
+      "id": "g6-fin-03-17",
+      "prompt": "Find the mistake:\n\"Harmful gases are produce by factories.\"\nWhich correction is right?",
+      "options": [
+        "\"are\" should be \"is\"",
+        "\"produce\" should be \"produced\"",
+        "\"gases\" should be \"gas\"",
+        "\"by\" should be \"from\""
+      ],
+      "correctIndex": 1,
+      "explanation": "Passive: are + past participle (produced)."
+    },
+    {
+      "id": "g6-fin-03-18",
+      "prompt": "Find the mistake:\n\"Students must to arrive before eight o'clock.\"\nWhich correction is right?",
+      "options": [
+        "\"before\" should be \"after\"",
+        "\"must to\" should be \"mustn't\"",
+        "\"arrive\" should be \"arrived\"",
+        "\"must to\" should be \"must\""
+      ],
+      "correctIndex": 3,
+      "explanation": "Must is followed by the base verb without to."
+    },
+    {
+      "id": "g6-fin-03-19",
+      "prompt": "Find the mistake:\n\"You mustn't to use your phone during the exam.\"\nWhich correction is right?",
+      "options": [
+        "\"use\" should be \"using\"",
+        "\"mustn't to\" should be \"mustn't\"",
+        "\"mustn't to\" should be \"don't have\"",
+        "\"during\" should be \"while\""
+      ],
+      "correctIndex": 1,
+      "explanation": "Mustn't is followed by the base verb without to."
+    },
+    {
+      "id": "g6-fin-03-20",
+      "prompt": "Find the mistake:\n\"You don't have bring a pencil. We will give you one.\"\nWhich correction is right?",
+      "options": [
+        "\"don't have\" should be \"mustn't\"",
+        "\"bring\" should be \"brought\"",
+        "\"don't have\" should be \"don't have to\"",
+        "\"give\" should be \"gave\""
+      ],
+      "correctIndex": 2,
+      "explanation": "The phrase is don't have to + verb."
+    },
+    {
+      "id": "g6-fin-03-21",
+      "prompt": "Find the mistake:\n\"She has wrote three emails this morning.\"\nWhich correction is right?",
+      "options": [
+        "\"this\" should be \"that\"",
+        "\"emails\" should be \"email\"",
+        "\"has\" should be \"have\"",
+        "\"wrote\" should be \"written\""
+      ],
+      "correctIndex": 3,
+      "explanation": "Present perfect: has + past participle (written)."
+    },
+    {
+      "id": "g6-fin-03-22",
+      "prompt": "Find the mistake:\n\"Have you ever ate Japanese food?\"\nWhich correction is right?",
+      "options": [
+        "\"ever\" should be \"never\"",
+        "\"food\" should be \"foods\"",
+        "\"Have\" should be \"Has\"",
+        "\"ate\" should be \"eaten\""
+      ],
+      "correctIndex": 3,
+      "explanation": "Present perfect: have + past participle (eaten)."
+    },
+    {
+      "id": "g6-fin-03-23",
+      "prompt": "Find the mistake:\n\"We have took many photos at the festival.\"\nWhich correction is right?",
+      "options": [
+        "\"took\" should be \"taken\"",
+        "\"at\" should be \"in\"",
+        "\"many\" should be \"much\"",
+        "\"have\" should be \"has\""
+      ],
+      "correctIndex": 0,
+      "explanation": "Present perfect: have + past participle (taken)."
+    },
+    {
+      "id": "g6-fin-03-24",
+      "prompt": "Find the mistake:\n\"I have finished my project last night.\"\nWhich correction is right?",
+      "options": [
+        "\"have finished\" should be \"finished\"",
+        "\"my\" should be \"mine\"",
+        "\"last\" should be \"next\"",
+        "\"have finished\" should be \"has finished\""
+      ],
+      "correctIndex": 0,
+      "explanation": "Use the past simple with a finished time like last night."
+    },
+    {
+      "id": "g6-fin-03-25",
+      "prompt": "Find the mistake:\n\"We have bought new school shoes two weeks ago.\"\nWhich correction is right?",
+      "options": [
+        "\"ago\" should be \"before\"",
+        "\"have bought\" should be \"has bought\"",
+        "\"new\" should be \"news\"",
+        "\"have bought\" should be \"bought\""
+      ],
+      "correctIndex": 3,
+      "explanation": "Ago shows a finished time, so use the past simple."
+    },
+    {
+      "id": "g6-fin-03-26",
+      "prompt": "Find the mistake:\n\"My brother has visited Petra in 2023.\"\nWhich correction is right?",
+      "options": [
+        "\"has visited\" should be \"visited\"",
+        "\"has visited\" should be \"have visited\"",
+        "\"Petra\" should be \"the Petra\"",
+        "\"in\" should be \"on\""
+      ],
+      "correctIndex": 0,
+      "explanation": "A finished year (in 2023) needs the past simple."
+    },
+    {
+      "id": "g6-fin-03-27",
+      "prompt": "Find the mistake:\n\"My parents has lived in this house since 2010.\"\nWhich correction is right?",
+      "options": [
+        "\"has\" should be \"have\"",
+        "\"since\" should be \"for\"",
+        "\"this\" should be \"these\"",
+        "\"lived\" should be \"live\""
+      ],
+      "correctIndex": 0,
+      "explanation": "Parents is plural, so use have."
+    },
+    {
+      "id": "g6-fin-03-28",
+      "prompt": "Find the mistake:\n\"Rana have already finished her homework.\"\nWhich correction is right?",
+      "options": [
+        "\"finished\" should be \"finish\"",
+        "\"have\" should be \"has\"",
+        "\"already\" should be \"yet\"",
+        "\"her\" should be \"his\""
+      ],
+      "correctIndex": 1,
+      "explanation": "Rana is singular, so use has."
+    },
+    {
+      "id": "g6-fin-03-29",
+      "prompt": "Find the mistake:\n\"I haven't seen my cousin since two years.\"\nWhich correction is right?",
+      "options": [
+        "\"since\" should be \"for\"",
+        "\"haven't\" should be \"didn't\"",
+        "\"years\" should be \"year\"",
+        "\"seen\" should be \"saw\""
+      ],
+      "correctIndex": 0,
+      "explanation": "Use for with a period of time and since with a starting point."
+    },
+    {
+      "id": "g6-fin-03-30",
+      "prompt": "Find the mistake:\n\"The scarves on this stall were weave by local women.\"\nWhich correction is right?",
+      "options": [
+        "\"weave\" should be \"woven\"",
+        "\"were\" should be \"was\"",
+        "\"local\" should be \"locals\"",
+        "\"by\" should be \"for\""
+      ],
+      "correctIndex": 0,
+      "explanation": "Passive: were + past participle (woven)."
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "title": "Rulebook Lighthouse",
+  "slug": "final-rulebook-lighthouse",
+  "order": 4,
+  "description": "Must, mustn't and don't have to, compound adjectives, non-defining relative clauses, the passive and phrasal verbs with pronouns.",
+  "unlocked": true,
+  "settings": {
+    "secondsPerQuestion": 60,
+    "defaultQuestionsPerTeam": 5,
+    "allowCrossTeamRepeats": false
+  },
+  "questions": [
+    {
+      "id": "g6-fin-04-01",
+      "prompt": "You ____ run near the swimming pool. It's dangerous and it isn't allowed.",
+      "options": [
+        "must",
+        "mustn't",
+        "have to",
+        "don't have to"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mustn't means it is not allowed."
+    },
+    {
+      "id": "g6-fin-04-02",
+      "prompt": "Tomorrow is a holiday, so we ____ get up early.",
+      "options": [
+        "must",
+        "has to",
+        "mustn't",
+        "don't have to"
+      ],
+      "correctIndex": 3,
+      "explanation": "Don't have to means it isn't necessary."
+    },
+    {
+      "id": "g6-fin-04-03",
+      "prompt": "All visitors ____ show their tickets at the entrance. It's a rule.",
+      "options": [
+        "mustn't",
+        "doesn't have to",
+        "don't have to",
+        "must"
+      ],
+      "correctIndex": 3,
+      "explanation": "Must shows a rule or obligation."
+    },
+    {
+      "id": "g6-fin-04-04",
+      "prompt": "You ____ wear your uniform on Fridays. You can wear your own clothes if you like.",
+      "options": [
+        "must",
+        "mustn't",
+        "has to",
+        "don't have to"
+      ],
+      "correctIndex": 3,
+      "explanation": "It is not necessary, so use don't have to."
+    },
+    {
+      "id": "g6-fin-04-05",
+      "prompt": "Students ____ copy answers from each other in the exam. It is forbidden.",
+      "options": [
+        "don't have to",
+        "doesn't have to",
+        "mustn't",
+        "must"
+      ],
+      "correctIndex": 2,
+      "explanation": "Forbidden means not allowed, so use mustn't."
+    },
+    {
+      "id": "g6-fin-04-06",
+      "prompt": "The school trip is free, so you ____ bring any money.",
+      "options": [
+        "must",
+        "have",
+        "don't have to",
+        "mustn't"
+      ],
+      "correctIndex": 2,
+      "explanation": "Money isn't necessary, so use don't have to."
+    },
+    {
+      "id": "g6-fin-04-07",
+      "prompt": "Drivers ____ wear a seat belt. It's the law.",
+      "options": [
+        "must",
+        "don't have to",
+        "mustn't",
+        "doesn't have to"
+      ],
+      "correctIndex": 0,
+      "explanation": "A law is an obligation, so use must."
+    },
+    {
+      "id": "g6-fin-04-08",
+      "prompt": "My uncle is very ____. He always listens to new ideas and different opinions.",
+      "options": [
+        "open-minded",
+        "full-time",
+        "second-hand",
+        "long-sleeved"
+      ],
+      "correctIndex": 0,
+      "explanation": "Open-minded describes someone who accepts new ideas."
+    },
+    {
+      "id": "g6-fin-04-09",
+      "prompt": "I bought a ____ bike from my neighbour because it was cheaper than a new one.",
+      "options": [
+        "second-hand",
+        "kind-hearted",
+        "full-time",
+        "open-minded"
+      ],
+      "correctIndex": 0,
+      "explanation": "Second-hand means owned by someone else before."
+    },
+    {
+      "id": "g6-fin-04-10",
+      "prompt": "It's very hot today, so I'm wearing a ____ T-shirt.",
+      "options": [
+        "long-sleeved",
+        "short-sleeved",
+        "full-time",
+        "kind-hearted"
+      ],
+      "correctIndex": 1,
+      "explanation": "Short sleeves keep you cool in hot weather."
+    },
+    {
+      "id": "g6-fin-04-11",
+      "prompt": "My mother works from 8 a.m. to 5 p.m., five days a week. She has a ____ job.",
+      "options": [
+        "part-time",
+        "full-time",
+        "short-sleeved",
+        "second-hand"
+      ],
+      "correctIndex": 1,
+      "explanation": "A job for the whole working week is a full-time job."
+    },
+    {
+      "id": "g6-fin-04-12",
+      "prompt": "Our neighbour is so ____ that she cooks for anyone who is ill.",
+      "options": [
+        "full-time",
+        "kind-hearted",
+        "long-sleeved",
+        "second-hand"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kind-hearted describes someone who is kind and caring."
+    },
+    {
+      "id": "g6-fin-04-13",
+      "prompt": "Which phrase is written correctly?",
+      "options": [
+        "a warm-hearted person",
+        "a warm-heart person",
+        "a hearted-warm person",
+        "a warm-hearts person"
+      ],
+      "correctIndex": 0,
+      "explanation": "The compound adjective is warm-hearted, with a hyphen and -ed."
+    },
+    {
+      "id": "g6-fin-04-14",
+      "prompt": "Join the sentences:\nMy cousin is a pilot. He has flown to twenty countries.",
+      "options": [
+        "My cousin who has flown to twenty countries, is a pilot.",
+        "My cousin, who has flown to twenty countries, is a pilot.",
+        "My cousin, which has flown to twenty countries, is a pilot.",
+        "My cousin, whose has flown to twenty countries, is a pilot."
+      ],
+      "correctIndex": 1,
+      "explanation": "A person needs who, and a non-defining clause has a comma on both sides."
+    },
+    {
+      "id": "g6-fin-04-15",
+      "prompt": "Join the sentences:\nPetra is a famous city. It was carved into red rock.",
+      "options": [
+        "Petra, which was carved into red rock, is a famous city.",
+        "Petra, that was carved into red rock, is a famous city.",
+        "Petra, who was carved into red rock, is a famous city.",
+        "Petra which was carved into red rock is a famous city."
+      ],
+      "correctIndex": 0,
+      "explanation": "A place needs which, with commas around the extra information."
+    },
+    {
+      "id": "g6-fin-04-16",
+      "prompt": "Join the sentences:\nRami is my best friend. His mother is a doctor.",
+      "options": [
+        "Rami, which mother is a doctor, is my best friend.",
+        "Rami, who mother is a doctor, is my best friend.",
+        "Rami, whose his mother is a doctor, is my best friend.",
+        "Rami, whose mother is a doctor, is my best friend."
+      ],
+      "correctIndex": 3,
+      "explanation": "Whose replaces his to show possession."
+    },
+    {
+      "id": "g6-fin-04-17",
+      "prompt": "Join the sentences:\nOur art teacher is very creative. She paints lanterns.",
+      "options": [
+        "Our art teacher, that paints lanterns, is very creative.",
+        "Our art teacher, whose paints lanterns, is very creative.",
+        "Our art teacher, who she paints lanterns, is very creative.",
+        "Our art teacher, who paints lanterns, is very creative."
+      ],
+      "correctIndex": 3,
+      "explanation": "Use who for a person and don't repeat the pronoun she."
+    },
+    {
+      "id": "g6-fin-04-18",
+      "prompt": "Join the sentences:\nThe Nile is the longest river in Africa. It flows through Egypt.",
+      "options": [
+        "The Nile, which flows through Egypt, is the longest river in Africa.",
+        "The Nile which flows through Egypt, is the longest river in Africa.",
+        "The Nile, who flows through Egypt, is the longest river in Africa.",
+        "The Nile, which it flows through Egypt, is the longest river in Africa."
+      ],
+      "correctIndex": 0,
+      "explanation": "A river needs which, with commas on both sides and no extra it."
+    },
+    {
+      "id": "g6-fin-04-19",
+      "prompt": "Sara, ____ brother plays for the national team, is in my class.",
+      "options": [
+        "that",
+        "who",
+        "which",
+        "whose"
+      ],
+      "correctIndex": 3,
+      "explanation": "Whose shows that the brother belongs to Sara."
+    },
+    {
+      "id": "g6-fin-04-20",
+      "prompt": "Rewrite in the passive:\nPeople speak English all over the world.",
+      "options": [
+        "English is spoken all over the world.",
+        "English is speak all over the world.",
+        "English spoken all over the world.",
+        "English was spoken all over the world."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present simple passive: is + past participle (spoken)."
+    },
+    {
+      "id": "g6-fin-04-21",
+      "prompt": "Rewrite in the passive:\nA local company makes these chairs from old car tyres.",
+      "options": [
+        "These chairs made from old car tyres.",
+        "These chairs is made from old car tyres.",
+        "These chairs are make from old car tyres.",
+        "These chairs are made from old car tyres."
+      ],
+      "correctIndex": 3,
+      "explanation": "Plural subject: are + past participle (made)."
+    },
+    {
+      "id": "g6-fin-04-22",
+      "prompt": "Rewrite in the passive:\nStudents should switch off the lights.",
+      "options": [
+        "The lights should are switched off.",
+        "The lights should switched off.",
+        "The lights should be switched off.",
+        "The lights should be switch off."
+      ],
+      "correctIndex": 2,
+      "explanation": "Modal passive: should be + past participle."
+    },
+    {
+      "id": "g6-fin-04-23",
+      "prompt": "Rewrite in the passive:\nVolunteers clean the beach every Saturday.",
+      "options": [
+        "The beach is cleaned every Saturday.",
+        "The beach cleaned every Saturday.",
+        "The beach is clean every Saturday.",
+        "The beach was cleaned every Saturday."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present simple passive: is + past participle (cleaned)."
+    },
+    {
+      "id": "g6-fin-04-24",
+      "prompt": "Rewrite in the passive:\nWe must save water.",
+      "options": [
+        "Water must be save.",
+        "Water must is saved.",
+        "Water must be saved.",
+        "Water must saved."
+      ],
+      "correctIndex": 2,
+      "explanation": "Modal passive: must be + past participle."
+    },
+    {
+      "id": "g6-fin-04-25",
+      "prompt": "Rewrite in the passive:\nThe town organises a festival every spring.",
+      "options": [
+        "A festival organised every spring.",
+        "A festival are organised every spring.",
+        "A festival is organised every spring.",
+        "A festival is organise every spring."
+      ],
+      "correctIndex": 2,
+      "explanation": "Singular subject: is + past participle (organised)."
+    },
+    {
+      "id": "g6-fin-04-26",
+      "prompt": "Original: He took off his sunglasses.\nWhich sentence uses a pronoun correctly?",
+      "options": [
+        "He took off them.",
+        "He took it off.",
+        "He took them off.",
+        "He them took off."
+      ],
+      "correctIndex": 2,
+      "explanation": "Sunglasses is plural, so use them, and it goes between the verb and off."
+    },
+    {
+      "id": "g6-fin-04-27",
+      "prompt": "Original: Put away your books.\nWhich sentence uses a pronoun correctly?",
+      "options": [
+        "Put them on.",
+        "Put away them.",
+        "Put them away.",
+        "Put it away."
+      ],
+      "correctIndex": 2,
+      "explanation": "Books is plural, so use them, and it goes before away."
+    },
+    {
+      "id": "g6-fin-04-28",
+      "prompt": "Original: They tried on the costumes.\nWhich sentence keeps the noun but moves it?",
+      "options": [
+        "They tried on them.",
+        "They tried the costumes on.",
+        "They tried them the costumes on.",
+        "They tried the on costumes."
+      ],
+      "correctIndex": 1,
+      "explanation": "A noun can go between the verb and the particle: tried the costumes on."
+    },
+    {
+      "id": "g6-fin-04-29",
+      "prompt": "Original: I put on my gloves.\nWhich sentence uses a pronoun correctly?",
+      "options": [
+        "I put them off.",
+        "I put them on.",
+        "I put it on.",
+        "I put on them."
+      ],
+      "correctIndex": 1,
+      "explanation": "Gloves is plural, so use them, and it goes before on."
+    },
+    {
+      "id": "g6-fin-04-30",
+      "prompt": "Which sentence is NOT correct?",
+      "options": [
+        "They took off their coats.",
+        "They took off them.",
+        "They took their coats off.",
+        "They took them off."
+      ],
+      "correctIndex": 1,
+      "explanation": "A pronoun can't go after off; it must be They took them off."
+    }
+  ]
+}

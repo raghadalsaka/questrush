@@ -33,7 +33,7 @@ There is no teacher account: the browser copy belongs to whoever uses this brows
 The game is defined by files deployed with the frontend, like Quizrush's `public/contests/`. The files are the same for every classroom.
 
 - **`public/game.json`** holds the general settings, for example `{ "title": "QuestRush", "currentTerm": "final", "terms": [{ "slug": "midterm", "title": "Midterm", "levels": 6 }, { "slug": "final", "title": "Final", "levels": 6 }] }`. Each term is its own map, with `levels` levels (1 to 50).
-- **Terms.** Opening a class (`#/c/<class>` for the teacher, `#/p/<class>` for the student link) first shows an exam picker with one card per term, marking `currentTerm` as the current exam; picking one opens that term's map at `#/c/<class>/<term>` or `#/p/<class>/<term>`, and **Change Exam** goes back to the picker. Only the current term can be played officially: the Stages tab lists its stages only, and a past term's Stages tab says it is view-only. A past term stays visible with its results, stars and finished stages, and its open stages can still be practised. Stars count only the shown term's correct answers. Results are keyed by stage slug, so a new term needs new slugs and nothing in the sheet changes. To start a new term, add it to `terms`, point `currentTerm` at it, put its stage files in `public/stages/<term>/` and publish.
+- **Terms.** Opening a class (`#/c/<class>` for the teacher, `#/p/<class>` for the student link) first shows an exam picker with one card per term; picking one opens that term's map at `#/c/<class>/<term>` or `#/p/<class>/<term>`, and **Change Exam** goes back to the picker. Only the current term can be played officially: the Stages tab lists its stages only, and a past term's Stages tab says it is view-only. A past term stays visible with its results, stars and finished stages, and its open stages can still be practised. Stars count only the shown term's correct answers. Results are keyed by stage slug, so a new term needs new slugs and nothing in the sheet changes. To start a new term, add it to `terms`, point `currentTerm` at it, put its stage files in `public/stages/<term>/` and publish.
 - **`public/stages/<term>/<slug>.json`** holds one stage; its folder is its term (for example `stages/final/`). It is a Quizrush contest file (`title`, `slug`, `settings`, `questions`) plus:
   - `order`: the level this stage fills in its term, from 1 to that term's `levels`;
   - `unlocked`: `true` or `false`;
@@ -98,7 +98,8 @@ The frontend tests never call Google.
 | File | What it is |
 | --- | --- |
 | `public/game.json` | Two terms of 6 levels: Midterm and Final, with Final current. |
-| `public/stages/midterm/*.json` | Six Grade 6 English midterm stages, all unlocked. The Final has no `stages/final/` folder yet, so its six islands show as Coming soon. |
+| `public/stages/midterm/*.json` | Six Grade 6 English midterm stages, all unlocked. |
+| `public/stages/final/*.json` | Six Grade 6 English final stages, all unlocked: two vocabulary, two grammar and two reading stages written to prepare for the final exam. |
 | `samples/students.xlsx` | A synthetic roster with a header row and 26 valid names. It also has blank rows, extra spaces, two students both named "Sam Lee", a number (`12345`), an empty cell and `???`, to try the import preview. |
 
 ## Importing students
