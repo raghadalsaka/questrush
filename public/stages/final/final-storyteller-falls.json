@@ -92,7 +92,7 @@
         "Uniforms were too expensive in the shops."
       ],
       "correctIndex": 2,
-      "explanation": "Many uniforms were thrown away though most were in good condition."
+      "explanation": "Many students threw away uniforms even though most were still in good condition."
     },
     {
       "id": "g6-fin-06-08",
@@ -156,7 +156,7 @@
     },
     {
       "id": "g6-fin-06-13",
-      "prompt": "THE PHARAOH'S NECKLACE\nOn a school trip, Laila's class visited a museum room full of objects from Ancient Egypt. In the middle of the room, a wide gold necklace with blue stones lay in a glass case. The guide explained that it had belonged to a pharaoh's daughter. In Ancient Egypt, jewellery was not only for beauty. Gold showed a person's wealth and high status, while poorer people wore jewellery made of shells or painted clay. Some designs were also believed to protect the person wearing them. Laila was surprised to learn that men wore jewellery as well as women. Back at school, the class made their own necklaces from pasta and paint. Each student had to choose a symbol and explain what it represented. Laila chose a small sun because, she said, it symbolised a fresh start every morning.\n\nWho did the gold necklace belong to?",
+      "prompt": "THE PHARAOH'S NECKLACE\nOn a school trip, Laila's class visited a museum room full of objects from Ancient Egypt. In the middle of the room, a wide gold necklace with blue stones lay in a glass case. The guide explained that it had belonged to a pharaoh's daughter. In Ancient Egypt, jewellery was not only for beauty. Gold showed a person's wealth and high status, while poorer people wore jewellery made of shells or painted clay. People also believed that some designs protected the person wearing them. Laila was surprised to learn that men wore jewellery as well as women. Back at school, the class made their own necklaces from pasta and paint. Each student had to choose a symbol and explain what it represented. Laila chose a small sun because, she said, it symbolised a fresh start every morning.\n\nWho did the gold necklace belong to?",
       "options": [
         "The museum guide.",
         "A pharaoh's daughter.",
@@ -168,7 +168,7 @@
     },
     {
       "id": "g6-fin-06-14",
-      "prompt": "THE PHARAOH'S NECKLACE\nOn a school trip, Laila's class visited a museum room full of objects from Ancient Egypt. In the middle of the room, a wide gold necklace with blue stones lay in a glass case. The guide explained that it had belonged to a pharaoh's daughter. In Ancient Egypt, jewellery was not only for beauty. Gold showed a person's wealth and high status, while poorer people wore jewellery made of shells or painted clay. Some designs were also believed to protect the person wearing them. Laila was surprised to learn that men wore jewellery as well as women. Back at school, the class made their own necklaces from pasta and paint. Each student had to choose a symbol and explain what it represented. Laila chose a small sun because, she said, it symbolised a fresh start every morning.\n\nAccording to the guide, what did gold jewellery show?",
+      "prompt": "THE PHARAOH'S NECKLACE\nOn a school trip, Laila's class visited a museum room full of objects from Ancient Egypt. In the middle of the room, a wide gold necklace with blue stones lay in a glass case. The guide explained that it had belonged to a pharaoh's daughter. In Ancient Egypt, jewellery was not only for beauty. Gold showed a person's wealth and high status, while poorer people wore jewellery made of shells or painted clay. People also believed that some designs protected the person wearing them. Laila was surprised to learn that men wore jewellery as well as women. Back at school, the class made their own necklaces from pasta and paint. Each student had to choose a symbol and explain what it represented. Laila chose a small sun because, she said, it symbolised a fresh start every morning.\n\nAccording to the guide, what did gold jewellery show?",
       "options": [
         "That the person liked the colour blue.",
         "That the person was poor.",
@@ -180,7 +180,7 @@
     },
     {
       "id": "g6-fin-06-15",
-      "prompt": "THE PHARAOH'S NECKLACE\nOn a school trip, Laila's class visited a museum room full of objects from Ancient Egypt. In the middle of the room, a wide gold necklace with blue stones lay in a glass case. The guide explained that it had belonged to a pharaoh's daughter. In Ancient Egypt, jewellery was not only for beauty. Gold showed a person's wealth and high status, while poorer people wore jewellery made of shells or painted clay. Some designs were also believed to protect the person wearing them. Laila was surprised to learn that men wore jewellery as well as women. Back at school, the class made their own necklaces from pasta and paint. Each student had to choose a symbol and explain what it represented. Laila chose a small sun because, she said, it symbolised a fresh start every morning.\n\nWhat did poorer people use for their jewellery?",
+      "prompt": "THE PHARAOH'S NECKLACE\nOn a school trip, Laila's class visited a museum room full of objects from Ancient Egypt. In the middle of the room, a wide gold necklace with blue stones lay in a glass case. The guide explained that it had belonged to a pharaoh's daughter. In Ancient Egypt, jewellery was not only for beauty. Gold showed a person's wealth and high status, while poorer people wore jewellery made of shells or painted clay. People also believed that some designs protected the person wearing them. Laila was surprised to learn that men wore jewellery as well as women. Back at school, the class made their own necklaces from pasta and paint. Each student had to choose a symbol and explain what it represented. Laila chose a small sun because, she said, it symbolised a fresh start every morning.\n\nWhat did poorer people use for their jewellery?",
       "options": [
         "Shells or painted clay.",
         "Pasta and paint.",
@@ -192,7 +192,7 @@
     },
     {
       "id": "g6-fin-06-16",
-      "prompt": "THE PHARAOH'S NECKLACE\nOn a school trip, Laila's class visited a museum room full of objects from Ancient Egypt. In the middle of the room, a wide gold necklace with blue stones lay in a glass case. The guide explained that it had belonged to a pharaoh's daughter. In Ancient Egypt, jewellery was not only for beauty. Gold showed a person's wealth and high status, while poorer people wore jewellery made of shells or painted clay. Some designs were also believed to protect the person wearing them. Laila was surprised to learn that men wore jewellery as well as women. Back at school, the class made their own necklaces from pasta and paint. Each student had to choose a symbol and explain what it represented. Laila chose a small sun because, she said, it symbolised a fresh start every morning.\n\nWhat surprised Laila?",
+      "prompt": "THE PHARAOH'S NECKLACE\nOn a school trip, Laila's class visited a museum room full of objects from Ancient Egypt. In the middle of the room, a wide gold necklace with blue stones lay in a glass case. The guide explained that it had belonged to a pharaoh's daughter. In Ancient Egypt, jewellery was not only for beauty. Gold showed a person's wealth and high status, while poorer people wore jewellery made of shells or painted clay. People also believed that some designs protected the person wearing them. Laila was surprised to learn that men wore jewellery as well as women. Back at school, the class made their own necklaces from pasta and paint. Each student had to choose a symbol and explain what it represented. Laila chose a small sun because, she said, it symbolised a fresh start every morning.\n\nWhat surprised Laila?",
       "options": [
         "The necklace was blue.",
         "Men wore jewellery too.",
@@ -204,7 +204,7 @@
     },
     {
       "id": "g6-fin-06-17",
-      "prompt": "THE PHARAOH'S NECKLACE\nOn a school trip, Laila's class visited a museum room full of objects from Ancient Egypt. In the middle of the room, a wide gold necklace with blue stones lay in a glass case. The guide explained that it had belonged to a pharaoh's daughter. In Ancient Egypt, jewellery was not only for beauty. Gold showed a person's wealth and high status, while poorer people wore jewellery made of shells or painted clay. Some designs were also believed to protect the person wearing them. Laila was surprised to learn that men wore jewellery as well as women. Back at school, the class made their own necklaces from pasta and paint. Each student had to choose a symbol and explain what it represented. Laila chose a small sun because, she said, it symbolised a fresh start every morning.\n\nWhy did Laila choose a sun?",
+      "prompt": "THE PHARAOH'S NECKLACE\nOn a school trip, Laila's class visited a museum room full of objects from Ancient Egypt. In the middle of the room, a wide gold necklace with blue stones lay in a glass case. The guide explained that it had belonged to a pharaoh's daughter. In Ancient Egypt, jewellery was not only for beauty. Gold showed a person's wealth and high status, while poorer people wore jewellery made of shells or painted clay. People also believed that some designs protected the person wearing them. Laila was surprised to learn that men wore jewellery as well as women. Back at school, the class made their own necklaces from pasta and paint. Each student had to choose a symbol and explain what it represented. Laila chose a small sun because, she said, it symbolised a fresh start every morning.\n\nWhy did Laila choose a sun?",
       "options": [
         "It was the easiest symbol to paint.",
         "It was on the pharaoh's necklace.",
@@ -216,7 +216,7 @@
     },
     {
       "id": "g6-fin-06-18",
-      "prompt": "THE PHARAOH'S NECKLACE\nOn a school trip, Laila's class visited a museum room full of objects from Ancient Egypt. In the middle of the room, a wide gold necklace with blue stones lay in a glass case. The guide explained that it had belonged to a pharaoh's daughter. In Ancient Egypt, jewellery was not only for beauty. Gold showed a person's wealth and high status, while poorer people wore jewellery made of shells or painted clay. Some designs were also believed to protect the person wearing them. Laila was surprised to learn that men wore jewellery as well as women. Back at school, the class made their own necklaces from pasta and paint. Each student had to choose a symbol and explain what it represented. Laila chose a small sun because, she said, it symbolised a fresh start every morning.\n\nWhat was the main purpose of the classroom activity?",
+      "prompt": "THE PHARAOH'S NECKLACE\nOn a school trip, Laila's class visited a museum room full of objects from Ancient Egypt. In the middle of the room, a wide gold necklace with blue stones lay in a glass case. The guide explained that it had belonged to a pharaoh's daughter. In Ancient Egypt, jewellery was not only for beauty. Gold showed a person's wealth and high status, while poorer people wore jewellery made of shells or painted clay. People also believed that some designs protected the person wearing them. Laila was surprised to learn that men wore jewellery as well as women. Back at school, the class made their own necklaces from pasta and paint. Each student had to choose a symbol and explain what it represented. Laila chose a small sun because, she said, it symbolised a fresh start every morning.\n\nWhat was the main purpose of the classroom activity?",
       "options": [
         "To copy the museum necklace exactly.",
         "To show that symbols can carry meaning.",

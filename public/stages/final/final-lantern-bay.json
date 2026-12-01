@@ -316,7 +316,7 @@
       "options": [
         "tradition",
         "wisdom",
-        "wealth",
+        "climate",
         "status"
       ],
       "correctIndex": 1,
@@ -336,12 +336,12 @@
     },
     {
       "id": "g6-fin-01-28",
-      "prompt": "In many countries, you become an ____ when you are eighteen.",
+      "prompt": "In many countries, you become ____ when you are eighteen.",
       "options": [
-        "teenager",
-        "nephew",
-        "adult",
-        "toddler"
+        "a teenager",
+        "a nephew",
+        "an adult",
+        "a toddler"
       ],
       "correctIndex": 2,
       "explanation": "An adult is a fully grown person."

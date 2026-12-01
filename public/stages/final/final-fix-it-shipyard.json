@@ -219,7 +219,7 @@
       "prompt": "Find the mistake:\n\"Students must to arrive before eight o'clock.\"\nWhich correction is right?",
       "options": [
         "\"before\" should be \"after\"",
-        "\"must to\" should be \"mustn't\"",
+        "\"Students\" should be \"Student\"",
         "\"arrive\" should be \"arrived\"",
         "\"must to\" should be \"must\""
       ],
@@ -242,7 +242,7 @@
       "id": "g6-fin-03-20",
       "prompt": "Find the mistake:\n\"You don't have bring a pencil. We will give you one.\"\nWhich correction is right?",
       "options": [
-        "\"don't have\" should be \"mustn't\"",
+        "\"don't have\" should be \"doesn't have\"",
         "\"bring\" should be \"brought\"",
         "\"don't have\" should be \"don't have to\"",
         "\"give\" should be \"gave\""
