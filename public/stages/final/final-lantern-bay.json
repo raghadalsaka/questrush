@@ -192,7 +192,7 @@
     },
     {
       "id": "g6-fin-01-16",
-      "prompt": "My aunts, uncles and cousins are all my ____.",
+      "prompt": "At Eid lunch, all our ____ came to my grandmother's house: aunts, uncles, cousins and their children.",
       "options": [
         "pharaohs",
         "toddlers",
@@ -252,7 +252,7 @@
     },
     {
       "id": "g6-fin-01-21",
-      "prompt": "The museum displayed gold ____ worn by Egyptian queens, such as bracelets and earrings.",
+      "prompt": "The museum displayed the gold ____ of Egyptian queens, such as bracelets and earrings.",
       "options": [
         "wisdom",
         "jewellery",

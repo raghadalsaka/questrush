@@ -305,7 +305,7 @@
         "Three weeks ago.",
         "So far.",
         "Up to now.",
-        "Since Monday until now."
+        "Since Monday."
       ],
       "correctIndex": 0,
       "explanation": "Ago places an action at a finished point in the past."

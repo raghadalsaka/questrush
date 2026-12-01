@@ -68,7 +68,7 @@
         "Buy a bigger lantern next year."
       ],
       "correctIndex": 2,
-      "explanation": "She wrote the instructions so the tradition would not be lost."
+      "explanation": "She decided to write down the instructions so the tradition would not be lost."
     },
     {
       "id": "g6-fin-06-06",
@@ -128,7 +128,7 @@
         "They painted and decorated them."
       ],
       "correctIndex": 2,
-      "explanation": "They checked every item, washed it and sewed on buttons."
+      "explanation": "They checked every item, washed anything that needed it and sewed on missing buttons."
     },
     {
       "id": "g6-fin-06-11",
@@ -168,7 +168,7 @@
     },
     {
       "id": "g6-fin-06-14",
-      "prompt": "THE PHARAOH'S NECKLACE\nOn a school trip, Laila's class visited a museum room full of objects from Ancient Egypt. In the middle of the room, a wide gold necklace with blue stones lay in a glass case. The guide explained that it had belonged to a pharaoh's daughter. In Ancient Egypt, jewellery was not only for beauty. Gold showed a person's wealth and high status, while poorer people wore jewellery made of shells or painted clay. People also believed that some designs protected the person wearing them. Laila was surprised to learn that men wore jewellery as well as women. Back at school, the class made their own necklaces from pasta and paint. Each student had to choose a symbol and explain what it represented. Laila chose a small sun because, she said, it symbolised a fresh start every morning.\n\nAccording to the guide, what did gold jewellery show?",
+      "prompt": "THE PHARAOH'S NECKLACE\nOn a school trip, Laila's class visited a museum room full of objects from Ancient Egypt. In the middle of the room, a wide gold necklace with blue stones lay in a glass case. The guide explained that it had belonged to a pharaoh's daughter. In Ancient Egypt, jewellery was not only for beauty. Gold showed a person's wealth and high status, while poorer people wore jewellery made of shells or painted clay. People also believed that some designs protected the person wearing them. Laila was surprised to learn that men wore jewellery as well as women. Back at school, the class made their own necklaces from pasta and paint. Each student had to choose a symbol and explain what it represented. Laila chose a small sun because, she said, it symbolised a fresh start every morning.\n\nAccording to the text, what did gold jewellery show?",
       "options": [
         "That the person liked the colour blue.",
         "That the person was poor.",

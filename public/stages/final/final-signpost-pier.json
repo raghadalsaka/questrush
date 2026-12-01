@@ -17,10 +17,10 @@
         "Swimmers must clean the pool on Friday.",
         "The pool will be closed all weekend.",
         "The pool will open later than usual on Saturday.",
-        "The pool will close early on Friday."
+        "The pool will close at 4 p.m. on Friday."
       ],
       "correctIndex": 3,
-      "explanation": "Only Friday is affected; Saturday is as usual."
+      "explanation": "The pool closes at 4 p.m. on Friday for cleaning and opens as usual on Saturday morning."
     },
     {
       "id": "g6-fin-05-02",
@@ -108,11 +108,11 @@
     },
     {
       "id": "g6-fin-05-09",
-      "prompt": "SCHOOL TRIP: The coach now leaves at 8:30, thirty minutes earlier than planned. Be at school by 8:15.\n\nWhat does the notice mean?",
+      "prompt": "SCHOOL TRIP: The coach now leaves at 8:30 instead of 9:00. Be at school by 8:15.\n\nWhat does the notice mean?",
       "options": [
         "Pupils must arrive before the new departure time.",
         "The school has cancelled the trip.",
-        "The coach will leave later than planned.",
+        "The coach will leave later than before.",
         "Pupils should arrive at 9:00."
       ],
       "correctIndex": 0,
@@ -120,15 +120,15 @@
     },
     {
       "id": "g6-fin-05-10",
-      "prompt": "Dad,\nPractice finished early because the coach is ill. I'm at Sami's house. Can you pick me up from there instead of from school?\nAdam\n\nWhat does Adam want?",
+      "prompt": "Dad,\nPractice finished early because the coach is ill. I'm at Sami's house. Can you pick me up from there instead of from school?\nAdam\n\nWhat does Adam ask his dad to do?",
       "options": [
-        "To go to practice tomorrow.",
-        "To be collected from a different place.",
-        "To visit the coach.",
-        "To stay at school until late."
+        "Take him to practice tomorrow.",
+        "Pick him up from a different place.",
+        "Take him to visit the coach.",
+        "Let him stay at school until late."
       ],
       "correctIndex": 1,
-      "explanation": "He asks to be picked up at Sami's house instead of school."
+      "explanation": "He asks his dad to pick him up at Sami's house instead of at school."
     },
     {
       "id": "g6-fin-05-11",
@@ -312,7 +312,7 @@
     },
     {
       "id": "g6-fin-05-26",
-      "prompt": "Read the activities.\n- Green Market – sell vegetables grown in the school garden\n- Climate Detectives – record the weather every day and compare it with past years\n- Second-hand Shop – collect used clothes, clean them and sell them cheaply\n- Ancient Jewellery – learn what rings and necklaces meant in Ancient Egypt and make copies\n- Beach Rescue – remove plastic from the beach and protect turtle nests\n- Festival Dance – learn traditional dances for the spring celebration\n\nNour is worried about plastic in the sea and wants to protect sea animals.\nWhich activity is the best match?",
+      "prompt": "Read the activities.\n- Green Market – sell vegetables grown in the school garden\n- Climate Detectives – record the weather every day and compare it with past years\n- Second-hand Shop – collect used clothes, clean them and sell them cheaply\n- Ancient Jewellery – learn how rings and necklaces showed wealth and status in Ancient Egypt and make copies\n- Beach Rescue – remove plastic from the beach and protect turtle nests\n- Festival Dance – learn traditional dances for the spring celebration\n\nNour is worried about plastic in the sea and wants to protect sea animals.\nWhich activity is the best match?",
       "options": [
         "Green Market – sell vegetables grown in the school garden",
         "Beach Rescue – remove plastic from the beach and protect turtle nests",
@@ -324,7 +324,7 @@
     },
     {
       "id": "g6-fin-05-27",
-      "prompt": "Read the activities.\n- Green Market – sell vegetables grown in the school garden\n- Climate Detectives – record the weather every day and compare it with past years\n- Second-hand Shop – collect used clothes, clean them and sell them cheaply\n- Ancient Jewellery – learn what rings and necklaces meant in Ancient Egypt and make copies\n- Beach Rescue – remove plastic from the beach and protect turtle nests\n- Festival Dance – learn traditional dances for the spring celebration\n\nSamer wants to find out how the weather in his area has changed over time.\nWhich activity is the best match?",
+      "prompt": "Read the activities.\n- Green Market – sell vegetables grown in the school garden\n- Climate Detectives – record the weather every day and compare it with past years\n- Second-hand Shop – collect used clothes, clean them and sell them cheaply\n- Ancient Jewellery – learn how rings and necklaces showed wealth and status in Ancient Egypt and make copies\n- Beach Rescue – remove plastic from the beach and protect turtle nests\n- Festival Dance – learn traditional dances for the spring celebration\n\nSamer wants to find out how the weather in his area has changed over time.\nWhich activity is the best match?",
       "options": [
         "Festival Dance – learn traditional dances for the spring celebration",
         "Green Market – sell vegetables grown in the school garden",
@@ -336,11 +336,11 @@
     },
     {
       "id": "g6-fin-05-28",
-      "prompt": "Read the activities.\n- Green Market – sell vegetables grown in the school garden\n- Climate Detectives – record the weather every day and compare it with past years\n- Second-hand Shop – collect used clothes, clean them and sell them cheaply\n- Ancient Jewellery – learn what rings and necklaces meant in Ancient Egypt and make copies\n- Beach Rescue – remove plastic from the beach and protect turtle nests\n- Festival Dance – learn traditional dances for the spring celebration\n\nAya wants to give old clothes a second life and help families save money.\nWhich activity is the best match?",
+      "prompt": "Read the activities.\n- Green Market – sell vegetables grown in the school garden\n- Climate Detectives – record the weather every day and compare it with past years\n- Second-hand Shop – collect used clothes, clean them and sell them cheaply\n- Ancient Jewellery – learn how rings and necklaces showed wealth and status in Ancient Egypt and make copies\n- Beach Rescue – remove plastic from the beach and protect turtle nests\n- Festival Dance – learn traditional dances for the spring celebration\n\nAya wants to give old clothes a second life and help families save money.\nWhich activity is the best match?",
       "options": [
         "Beach Rescue – remove plastic from the beach and protect turtle nests",
         "Second-hand Shop – collect used clothes, clean them and sell them cheaply",
-        "Ancient Jewellery – learn what rings and necklaces meant in Ancient Egypt and make copies",
+        "Ancient Jewellery – learn how rings and necklaces showed wealth and status in Ancient Egypt and make copies",
         "Green Market – sell vegetables grown in the school garden"
       ],
       "correctIndex": 1,
@@ -348,21 +348,21 @@
     },
     {
       "id": "g6-fin-05-29",
-      "prompt": "Read the activities.\n- Green Market – sell vegetables grown in the school garden\n- Climate Detectives – record the weather every day and compare it with past years\n- Second-hand Shop – collect used clothes, clean them and sell them cheaply\n- Ancient Jewellery – learn what rings and necklaces meant in Ancient Egypt and make copies\n- Beach Rescue – remove plastic from the beach and protect turtle nests\n- Festival Dance – learn traditional dances for the spring celebration\n\nBilal wants to learn how people in the past showed that they were rich or important.\nWhich activity is the best match?",
+      "prompt": "Read the activities.\n- Green Market – sell vegetables grown in the school garden\n- Climate Detectives – record the weather every day and compare it with past years\n- Second-hand Shop – collect used clothes, clean them and sell them cheaply\n- Ancient Jewellery – learn how rings and necklaces showed wealth and status in Ancient Egypt and make copies\n- Beach Rescue – remove plastic from the beach and protect turtle nests\n- Festival Dance – learn traditional dances for the spring celebration\n\nBilal wants to learn how people in the past showed that they were rich or important.\nWhich activity is the best match?",
       "options": [
         "Climate Detectives – record the weather every day and compare it with past years",
-        "Ancient Jewellery – learn what rings and necklaces meant in Ancient Egypt and make copies",
+        "Ancient Jewellery – learn how rings and necklaces showed wealth and status in Ancient Egypt and make copies",
         "Second-hand Shop – collect used clothes, clean them and sell them cheaply",
         "Festival Dance – learn traditional dances for the spring celebration"
       ],
       "correctIndex": 1,
-      "explanation": "Ancient Jewellery matches what the student wants: learn what rings and necklaces meant in Ancient Egypt and make copies."
+      "explanation": "Ancient Jewellery matches what the student wants: learn how rings and necklaces showed wealth and status in Ancient Egypt and make copies."
     },
     {
       "id": "g6-fin-05-30",
-      "prompt": "Read the activities.\n- Green Market – sell vegetables grown in the school garden\n- Climate Detectives – record the weather every day and compare it with past years\n- Second-hand Shop – collect used clothes, clean them and sell them cheaply\n- Ancient Jewellery – learn what rings and necklaces meant in Ancient Egypt and make copies\n- Beach Rescue – remove plastic from the beach and protect turtle nests\n- Festival Dance – learn traditional dances for the spring celebration\n\nJana loves moving to music and wants to perform at a traditional celebration.\nWhich activity is the best match?",
+      "prompt": "Read the activities.\n- Green Market – sell vegetables grown in the school garden\n- Climate Detectives – record the weather every day and compare it with past years\n- Second-hand Shop – collect used clothes, clean them and sell them cheaply\n- Ancient Jewellery – learn how rings and necklaces showed wealth and status in Ancient Egypt and make copies\n- Beach Rescue – remove plastic from the beach and protect turtle nests\n- Festival Dance – learn traditional dances for the spring celebration\n\nJana loves moving to music and wants to perform at a traditional celebration.\nWhich activity is the best match?",
       "options": [
-        "Ancient Jewellery – learn what rings and necklaces meant in Ancient Egypt and make copies",
+        "Ancient Jewellery – learn how rings and necklaces showed wealth and status in Ancient Egypt and make copies",
         "Climate Detectives – record the weather every day and compare it with past years",
         "Festival Dance – learn traditional dances for the spring celebration",
         "Green Market – sell vegetables grown in the school garden"

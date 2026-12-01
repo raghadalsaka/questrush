@@ -63,12 +63,12 @@
       "prompt": "MUSEUM TRIP: Bring a packed lunch and water. There is no cafe at the museum.\n\nWhy must pupils bring lunch?",
       "options": [
         "They must give food to the guide.",
-        "There is nowhere to buy food at the museum.",
+        "There is no cafe at the museum.",
         "The trip finishes before lunch.",
         "Food is not allowed on the trip."
       ],
       "correctIndex": 1,
-      "explanation": "The notice explains that the museum has no cafe."
+      "explanation": "The notice gives the reason: there is no cafe at the museum."
     },
     {
       "id": "g6-mid-02-06",
@@ -348,7 +348,7 @@
     },
     {
       "id": "g6-mid-02-29",
-      "prompt": "CLASS MESSAGE: The deadline for the poster is now Sunday, two days later than planned.\n\nWhat does the message mean?",
+      "prompt": "CLASS MESSAGE: The deadline for the poster is now Sunday, two days later than before.\n\nWhat does the message mean?",
       "options": [
         "The deadline has not changed.",
         "The teacher has cancelled the poster task.",

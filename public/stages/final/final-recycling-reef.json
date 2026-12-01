@@ -188,7 +188,7 @@
         "climate"
       ],
       "correctIndex": 0,
-      "explanation": "Pollution is damage caused by harmful substances."
+      "explanation": "Pollution is damage that harmful substances cause to air, water or land."
     },
     {
       "id": "g6-fin-02-16",
@@ -212,7 +212,7 @@
         "lanterns"
       ],
       "correctIndex": 0,
-      "explanation": "Carbon emissions are gases such as carbon dioxide released by burning fuel."
+      "explanation": "Carbon emissions are gases such as carbon dioxide that come from burning fuel."
     },
     {
       "id": "g6-fin-02-18",
@@ -228,19 +228,19 @@
     },
     {
       "id": "g6-fin-02-19",
-      "prompt": "____ is a plant that grows in the sea and is eaten in some countries.",
+      "prompt": "Green or brown algae growing in the sea are called ____.",
       "options": [
-        "Cotton",
-        "Leather",
-        "Seaweed",
-        "Wool"
+        "cotton",
+        "leather",
+        "seaweed",
+        "wool"
       ],
       "correctIndex": 2,
-      "explanation": "Seaweed grows in the sea; cotton grows on land."
+      "explanation": "Green or brown algae that grow in the sea are called seaweed; cotton, leather and wool come from land."
     },
     {
       "id": "g6-fin-02-20",
-      "prompt": "Many T-shirts are made from ____, a plant grown by farmers in hot countries.",
+      "prompt": "Many T-shirts are made from ____, a plant that farmers grow in hot countries.",
       "options": [
         "cotton",
         "seaweed",
@@ -252,7 +252,7 @@
     },
     {
       "id": "g6-fin-02-21",
-      "prompt": "Buying second-hand clothes ____ waste, because fewer new clothes need to be made.",
+      "prompt": "Buying second-hand clothes ____ waste, because factories need to make fewer new clothes.",
       "options": [
         "decorates",
         "reduces",

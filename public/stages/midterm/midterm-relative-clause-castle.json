@@ -44,7 +44,7 @@
         "whose"
       ],
       "correctIndex": 2,
-      "explanation": "Which refers to a thing in a clause set off by commas; that is not used here."
+      "explanation": "Which refers to a thing in a clause between commas; that is not used here."
     },
     {
       "id": "g6-mid-06-04",
@@ -116,7 +116,7 @@
         "whose"
       ],
       "correctIndex": 1,
-      "explanation": "Who refers to a person in a clause separated by commas."
+      "explanation": "Who refers to a person in a clause between commas."
     },
     {
       "id": "g6-mid-06-10",

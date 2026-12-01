@@ -336,7 +336,7 @@
     },
     {
       "id": "g6-mid-03-28",
-      "prompt": "Read the projects.\n- Old Objects — research how people used household objects in the past.\n- Gift Makers — design and make new presents.\n- Family Performers — act out a story for an audience.\n- Celebration Reporters — interview visitors at local festivals.\n\nTariq wants to discover the purpose of tools used by people long ago.\nWhich project is the best match?",
+      "prompt": "Read the projects.\n- Old Objects — research how people used household objects in the past.\n- Gift Makers — design and make new presents.\n- Family Performers — act out a story for an audience.\n- Celebration Reporters — interview visitors at local festivals.\n\nTariq wants to discover the purpose of tools that people used long ago.\nWhich project is the best match?",
       "options": [
         "Family Performers — act out a story for an audience.",
         "Gift Makers — design and make new presents.",
